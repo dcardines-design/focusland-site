@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taking Notes by Hand vs Laptop: What the Research Really Says | Focusland</title>
+<meta name="description" content="Is writing notes by hand really better than typing? What the famous study and its replications found, plus 7 tips for better notes either way.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Focusland">
+<meta property="og:url" content="https://focusland.co/taking-notes-by-hand-vs-laptop/">
+<meta property="og:title" content="Taking notes by hand vs laptop: what the research really says">
+<meta property="og:description" content="Handwriting vs typing notes: what the research found, and how to take better notes either way.">
+<meta property="og:image" content="https://focusland.co/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://focusland.co/taking-notes-by-hand-vs-laptop/">
+<meta name="theme-color" content="#FFF7EA">
+<link rel="icon" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Taking notes by hand vs laptop: what the research really says",
+  "description": "What the famous handwriting study and its replications found about taking notes by hand or on a laptop, plus 7 tips for better notes.",
+  "image": "https://focusland.co/img/og.png",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "mainEntityOfPage": "https://focusland.co/taking-notes-by-hand-vs-laptop/",
+  "author": { "@type": "Organization", "name": "Rosebud Studio", "url": "https://focusland.co/" },
+  "publisher": { "@type": "Organization", "name": "Rosebud Studio", "logo": { "@type": "ImageObject", "url": "https://focusland.co/img/icon.png" } }
+}
+</script>
+<style>
+  :root {
+    --ink:#3B2614; --cream:#FFF7EA; --white:#FFFFFF; --orange:#F4A340; --green:#9BD06E;
+    --coin:#F6C443; --sky:#BDE2F2; --soft:#E6D6C1; --muted:#5A3C22;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink); font-family:Nunito, system-ui, sans-serif; font-weight:700; line-height:1.55; }
+  h1, h2, h3 { font-family:Fredoka, system-ui, sans-serif; font-weight:700; line-height:1.1; margin:0; }
+  a { color:inherit; }
+  img { display:block; max-width:100%; }
+  .wrap { max-width:760px; margin:0 auto; }
+
+  /* Chunky button, like the app's */
+  .btn { display:inline-flex; align-items:center; gap:10px; padding:14px 24px; border:3px solid var(--ink); border-radius:18px;
+         background:var(--orange); color:var(--ink); font-family:Fredoka, sans-serif; font-weight:600; font-size:19px;
+         text-decoration:none; box-shadow:0 6px 0 var(--ink); transition:transform .08s, box-shadow .08s; }
+  .btn:hover { transform:translateY(2px); box-shadow:0 4px 0 var(--ink); }
+  .btn:active { transform:translateY(5px); box-shadow:0 1px 0 var(--ink); }
+
+  /* Header, like the app's: cream, full width, a brown line along the bottom */
+  header { background:var(--cream); border-bottom:3px solid var(--ink); padding:14px 16px; position:sticky; top:0; z-index:10; }
+  nav { max-width:1080px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; position:relative; }
+  .logo { display:flex; align-items:center; gap:10px; font-family:Fredoka, sans-serif; font-size:26px; text-decoration:none; }
+  .logo img { width:42px; height:42px; border-radius:11px; border:2.5px solid var(--ink); }
+  nav .links { display:flex; gap:20px; font-size:15px; }
+  nav .links a { text-decoration:none; }
+  nav .links a[aria-current] { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
+  .menubtn { display:none; width:46px; height:46px; border:3px solid var(--ink); border-radius:50%; background:var(--cream); color:var(--ink);
+             box-shadow:0 4px 0 var(--ink); padding:0; place-items:center; cursor:pointer; transition:transform .08s, box-shadow .08s; }
+  .menubtn:active { transform:translateY(3px); box-shadow:0 1px 0 var(--ink); }
+  .menubtn svg { width:22px; height:22px; }
+  .menu { position:absolute; top:58px; right:0; width:min(260px, calc(100vw - 32px)); display:flex; flex-direction:column; text-align:left;
+          background:var(--cream); border:3px solid var(--ink); border-radius:22px; box-shadow:0 6px 0 var(--ink); padding:8px; }
+  .menu[hidden] { display:none; }
+  .menu a { font-family:Fredoka, sans-serif; font-weight:600; font-size:20px; text-decoration:none; padding:12px 14px; border-radius:14px; }
+  .menu a + a { border-top:2px solid var(--soft); border-radius:0 0 14px 14px; }
+  .menu a:active { background:#F1E4D3; }
+  @media (max-width:820px) { nav .links { display:none; } .menubtn { display:grid; } }
+
+  main { padding:56px 16px 96px; }
+  .intro { display:flex; align-items:center; gap:22px; }
+  .intro img { width:120px; flex-shrink:0; }
+  h1 { font-size:clamp(40px, 7vw, 60px); }
+  .intro p { margin:8px 0 0; font-size:18px; color:var(--muted); }
+
+  .card { background:var(--white); border:3px solid var(--ink); border-radius:24px; box-shadow:0 6px 0 var(--ink); padding:22px; }
+  .contact { margin-top:36px; display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
+  .contact h2 { font-size:24px; }
+  .contact p { margin:4px 0 0; color:var(--muted); }
+
+  .contact { scroll-margin-top:96px; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn.white { background:var(--white); }
+  .email { color:var(--ink); word-break:break-all; }
+  .copy { font:inherit; font-size:14px; color:var(--ink); background:#F1E4D3; border:2px solid var(--ink); border-radius:999px; padding:1px 12px; margin-left:4px; cursor:pointer; }
+  h2.faqhead { font-size:30px; margin:56px 0 16px; }
+  .faq { display:flex; flex-direction:column; gap:14px; }
+  details { background:var(--white); border:3px solid var(--ink); border-radius:20px; box-shadow:0 4px 0 var(--ink); }
+  summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:14px;
+            padding:16px 18px; font-family:Fredoka, sans-serif; font-weight:600; font-size:19px; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:""; width:12px; height:12px; flex-shrink:0; border-right:3px solid var(--ink); border-bottom:3px solid var(--ink);
+                   margin-top:-6px; transform:rotate(45deg); transition:transform .15s; }
+  details[open] summary::after { margin-top:6px; transform:rotate(-135deg); }
+  details .a { border-top:2px solid var(--soft); margin:0 18px; padding:14px 0 18px; }
+  details .a p { margin:0; }
+  details .a p + p { margin-top:10px; }
+  .path { background:#F1E4D3; border-radius:8px; padding:1px 7px; white-space:nowrap; }
+
+  footer { background:var(--ink); color:var(--cream); padding:48px 16px 28px; font-size:15px; }
+  footer .wrap { max-width:1080px; }
+  .footgrid { display:grid; grid-template-columns:2fr 1fr 1fr; gap:32px; }
+  .footbrand .logo { color:var(--cream); }
+  .footbrand .logo img { border-color:var(--cream); }
+  .footbrand p { margin:10px 0 0; color:#E9DCC8; font-size:17px; }
+  .footcol { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
+  .footcol b { font-family:Fredoka, sans-serif; font-size:18px; margin-bottom:4px; }
+  .footcol a { color:#E9DCC8; text-decoration:none; }
+  .footcol a:hover { color:var(--cream); text-decoration:underline; }
+  .footbottom { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:44px; padding-top:18px; border-top:2px solid rgba(255,247,234,.18); color:#C9BBA6; font-size:14px; }
+  .verse { font-style:italic; }
+  @media (max-width:600px) { .footgrid { grid-template-columns:1fr 1fr; } .footbrand { grid-column:1 / -1; }
+    .intro { flex-direction:column; align-items:flex-start; gap:12px; } .intro img { width:110px; } .btns { width:100%; flex-direction:column; } .contact .btn { width:100%; justify-content:center; } }
+
+  .article { padding:48px 16px 96px; max-width:700px; }
+  .eyebrow { font-size:14px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:0 0 8px; }
+  .article h1 { font-size:clamp(34px, 6vw, 50px); }
+  .article .lede { font-size:20px; margin:18px 0 0; }
+  .article h2 { font-size:clamp(26px, 4vw, 32px); margin:48px 0 12px; }
+  .article h3 { font-size:21px; margin:26px 0 6px; }
+  .article p, .article li { font-size:18px; }
+  .article p { margin:0 0 14px; }
+  .article ul, .article ol { padding-left:22px; margin:0 0 14px; }
+  .article li { margin-bottom:10px; }
+  .article figure { margin:32px auto; max-width:440px; }
+  .card.cta { text-align:center; margin:40px 0 0; }
+  .card.cta h2 { margin:0 0 6px; }
+  .card.cta p { color:var(--muted); }
+  .byline { font-size:15px; color:var(--muted); margin:12px 0 0 !important; }
+  .article sup { font-size:.7em; line-height:0; }
+  .article sup a { text-decoration:none; color:var(--muted); padding:0 1px; }
+  .article p a, .sources a { text-decoration-thickness:2px; text-underline-offset:3px; }
+  .sources li { font-size:15px !important; color:var(--muted); word-break:break-word; scroll-margin-top:96px; }
+</style>
+<script src="/analytics.js"></script>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="logo" href="/"><img src="/img/icon.png" alt="">Focusland</a>
+    <div class="links"><a href="/#how">How it works</a><a href="/#rooms">Rooms</a><a href="/#plus">Focusland+</a><a href="/articles/">Articles</a><a href="/support.html">Support</a></div>
+    <button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="menu" id="menu" hidden><a href="/#how">How it works</a><a href="/#rooms">Rooms</a><a href="/#plus">Focusland+</a><a href="/articles/">Articles</a><a href="/support.html">Support</a></div>
+  </nav>
+</header>
+
+<main class="article wrap">
+  <p class="eyebrow"><a href="/articles/">Articles</a></p>
+  <h1>Taking notes by hand vs laptop: what the research really says</h1>
+  <p class="byline">By Rosebud Studio, the makers of Focusland. Updated November 29, 2026.</p>
+  <p class="lede">You've probably heard that writing notes by hand beats typing them. It's a popular idea, and it started with a real study. But the studies that came after tell a calmer story. The short version: how you take notes, and what you do with them later, matters more than the tool in your hand.</p>
+  <figure><img class="loop" data-base="/img/ArtNoteTaking" src="/img/ArtNoteTaking0.webp" alt="An orange tabby cat happily writing in a notebook with a pencil, a laptop open beside it on a little green rug" style="max-width:320px;margin:0 auto"></figure>
+
+  <h2>Why taking notes helps at all</h2>
+  <p>Researchers have long pointed to two ways notes help you learn. The first is the act of writing them: picking out what matters and putting it down makes you think about the material. The second is having something to study from later. An early review of the research argued that the second part, going back over your notes, does a lot of the heavy lifting, and that notes help most when you actually review them.<sup><a href="#s1">1</a></sup></p>
+  <p>A later meta-analysis, which pooled many experiments, found that simply taking notes, without reviewing them, gave a real but modest boost compared with just listening.<sup><a href="#s2">2</a></sup> So notes help a little while you write them, and more when you use them.</p>
+
+  <h2>The famous study: "the pen is mightier"</h2>
+  <p>In 2014, two psychologists had students watch short talks and take notes either by hand or on a laptop. Later, the students answered questions about the talks. The laptop group did about as well on plain facts but worse on questions that asked them to understand and connect ideas.<sup><a href="#s3">3</a></sup></p>
+  <p>Their explanation was interesting. Laptop notes had much more word-for-word copying of the speaker. Typing is fast enough to write down nearly everything, so you don't have to decide what matters. Writing by hand is slower, which pushes you to summarize in your own words. That extra thinking may be what helped.</p>
+  <p>The study was everywhere. Teachers banned laptops in class, and "write it by hand" became common study advice.</p>
+
+  <h2>What happened when others tried it again</h2>
+  <p>Good science checks big findings by repeating them. Two careful replications did just that.</p>
+  <p>In 2019, a team ran the study again and added more. When they combined their results with the original ones, the handwriting advantage was small and not reliable. They also found that once students got to study their notes, the gap between groups shrank further.<sup><a href="#s4">4</a></sup></p>
+  <p>In 2021, a large team repeated the first study as closely as they could. Laptop users again wrote more words and copied more word-for-word. But the two groups did about the same on both fact and understanding questions.<sup><a href="#s5">5</a></sup></p>
+  <p>So the honest summary is this: typing tends to produce longer, more copied notes, but there's no strong evidence that handwriting by itself makes you learn more. These studies were also small and mostly used single short talks, so they can't tell us everything about a whole semester.</p>
+
+  <h2>The bigger laptop problem: distraction</h2>
+  <p>There's one place where laptops do have a clear downside, and it isn't typing. It's everything else on the screen. In one set of experiments, students who were asked to multitask on a laptop during a lecture (checking other sites, doing small tasks) scored lower on a quiz afterwards. Even more striking, students sitting nearby who could see that screen also scored lower, though they weren't using a laptop at all.<sup><a href="#s6">6</a></sup></p>
+  <p>That fits with what we know about <a href="/why-multitasking-doesnt-work/">why multitasking doesn't work</a>. A laptop isn't bad for notes. A laptop with chat, email and a feed one click away is bad for attention.</p>
+
+  <h2>7 tips for better notes, whatever you use</h2>
+  <h3>1. Write in your own words</h3>
+  <p>This is the useful part of the 2014 idea. Instead of copying sentences, pause and summarize. If you type, try a rule like "no more than one line per idea."</p>
+  <h3>2. Pick the tool that fits the subject</h3>
+  <p>Math, chemistry and diagrams are often easier by hand. Long lectures with lots of words may be easier to keep up with by typing. Neither choice is wrong.</p>
+  <h3>3. Close everything else</h3>
+  <p>If you type, go full screen in one app, turn off notifications, and keep your phone out of reach. Our guide on <a href="/phone-distraction-while-studying/">phone distraction while studying</a> has more ideas.</p>
+  <h3>4. Leave space for questions</h3>
+  <p>Keep a margin or a little section at the end for "things I don't get yet." It gives you a clear place to start next time.</p>
+  <h3>5. Review within a day or two</h3>
+  <p>Notes do more when you go back over them. A short review soon after class, then a few more spread out over the next weeks, works well with <a href="/spaced-repetition/">spaced repetition</a>.</p>
+  <h3>6. Turn notes into questions</h3>
+  <p>Rather than rereading, cover your notes and try to answer questions from them. Testing yourself like this is one of the best-supported study habits around.</p>
+  <h3>7. Keep it simple</h3>
+  <p>Fancy colors and perfect layouts can eat a whole evening. Clear and readable is enough.</p>
+
+  <h2>How Focusland helps with study sessions</h2>
+  <p>Focusland is a cozy focus timer for the part that comes after note-taking: sitting down to review. You pick a room, sit down at a little table next to other studying cats, write what you're working on in the task box, and pick a 25 minute, 50 minute or no-timer session. Short breaks are 5 minutes and long breaks 15. Finishing a session earns coins and keeps your daily streak, and coins unlock new rooms. If you need to stop early, Hold to Give Up keeps your streak safe.</p>
+  <figure><img class="loop" data-base="/img/StudyTabby" src="/img/StudyTabby0.webp" alt="A tabby cat studying at its own little table"></figure>
+
+  <div class="card cta">
+    <h2>Pull up a chair.</h2>
+    <p>Focusland is coming soon to the App Store for iPhone.</p>
+    <a class="btn" href="/">See Focusland</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>Is it better to take notes by hand or on a laptop?</h3>
+  <p>Neither is clearly better. Replications found no reliable difference in what students remembered. Summarizing in your own words and reviewing your notes matter more than the tool.</p>
+  <h3>Does writing by hand help you remember?</h3>
+  <p>It may nudge you to summarize, since it's slower than typing. But studies that repeated the famous 2014 experiment didn't find a dependable memory boost from handwriting alone.</p>
+  <h3>Should I use a tablet and stylus?</h3>
+  <p>A stylus feels like handwriting but still lives on a device with apps and alerts. If it helps you write in your own words and you can keep notifications off, it's a fine middle ground.</p>
+  <h3>Do I need to rewrite my notes?</h3>
+  <p>Copying notes neatly takes a long time and isn't the same as studying. Turning them into questions and testing yourself is usually a better use of that time.</p>
+
+  <h2 id="sources">Sources</h2>
+  <ol class="sources">
+    <li id="s1">Kiewra, K. A. (1985). Investigating notetaking and review: A depth of processing alternative. <i>Educational Psychologist</i>, 20(1), 23–32. <a href="https://doi.org/10.1207/s15326985ep2001_4">doi.org/10.1207/s15326985ep2001_4</a></li>
+    <li id="s2">Kobayashi, K. (2005). What limits the encoding effect of note-taking? A meta-analytic examination. <i>Contemporary Educational Psychology</i>, 30(2), 242–262. <a href="https://doi.org/10.1016/j.cedpsych.2004.10.001">doi.org/10.1016/j.cedpsych.2004.10.001</a></li>
+    <li id="s3">Mueller, P. A., &amp; Oppenheimer, D. M. (2014). The pen is mightier than the keyboard: Advantages of longhand over laptop note taking. <i>Psychological Science</i>, 25(6), 1159–1168. <a href="https://doi.org/10.1177/0956797614524581">doi.org/10.1177/0956797614524581</a></li>
+    <li id="s4">Morehead, K., Dunlosky, J., &amp; Rawson, K. A. (2019). How much mightier is the pen than the keyboard for note-taking? A replication and extension of Mueller and Oppenheimer (2014). <i>Educational Psychology Review</i>, 31(3), 753–780. <a href="https://doi.org/10.1007/s10648-019-09468-2">doi.org/10.1007/s10648-019-09468-2</a></li>
+    <li id="s5">Urry, H. L., Crittle, C. S., Floerke, V. A., Leonard, M. Z., et al. (2021). Don't ditch the laptop just yet: A direct replication of Mueller and Oppenheimer's (2014) Study 1 plus mini meta-analyses across similar studies. <i>Psychological Science</i>, 32(3), 326–339. <a href="https://doi.org/10.1177/0956797620965541">doi.org/10.1177/0956797620965541</a></li>
+    <li id="s6">Sana, F., Weston, T., &amp; Cepeda, N. J. (2013). Laptop multitasking hinders classroom learning for both users and nearby peers. <i>Computers &amp; Education</i>, 62, 24–31. <a href="https://doi.org/10.1016/j.compedu.2012.10.003">doi.org/10.1016/j.compedu.2012.10.003</a></li>
+  </ol>
+</main>
+
+<footer>
+  <div class="wrap footgrid">
+    <div class="footbrand">
+      <a class="logo" href="/"><img src="/img/icon.png" alt="">Focusland</a>
+      <p>Never focus alone.</p>
+    </div>
+    <nav class="footcol" aria-label="Product">
+      <b>Focusland</b>
+      <a href="/#how">How it works</a>
+      <a href="/#rooms">Rooms</a>
+      <a href="/#plus">Focusland+</a>
+      <a href="/articles/">Articles</a>
+    </nav>
+    <nav class="footcol" aria-label="Help">
+      <b>Help</b>
+      <a href="/support.html">Support</a>
+      <a href="/support.html#contact">Contact</a>
+      <a href="https://dcardines-design.github.io/focusland-legal/">Privacy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
+      <a href="https://www.instagram.com/focusland.app/" rel="me">Instagram</a>
+    </nav>
+  </div>
+  <div class="wrap footbottom">
+    <span>© 2026 Focusland. Made with love by Rosebud Studio.</span>
+    <span class="verse">Matthew 6:34. Live it one day at a time, and trust God for tomorrow.</span>
+  </div>
+</footer>
+
+<script>
+  // Phone menu: the round button opens the links card; tapping a link or anywhere else closes it.
+  (function () {
+    var btn = document.querySelector('.menubtn'), menu = document.getElementById('menu');
+    function set(open) { menu.hidden = !open; btn.setAttribute('aria-expanded', open); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(menu.hidden); });
+    menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') set(false); });
+    document.addEventListener('click', function (e) { if (!menu.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  })();
+
+  // Plays each picture's 4 hand-drawn frames at 4 frames a second, like the app.
+  (function () {
+    var count = 0;
+    setInterval(function () {
+      document.querySelectorAll('img.loop').forEach(function (img) {
+        if (img._frame === undefined) {
+          img._frame = count++ % 4;
+          for (var k = 0; k < 4; k++) { new Image().src = img.dataset.base + k + '.webp'; }
+        }
+        img._frame = (img._frame + 1) % 4;
+        img.src = img.dataset.base + img._frame + '.webp';
+      });
+    }, 250);
+  })();
+</script>
+</body>
+</html>
