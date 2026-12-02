@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Eisenhower Matrix: How to Decide What to Do First | Focusland</title>
+<meta name="description" content="The Eisenhower matrix sorts your to-do list into four boxes so you can see what matters most. How it works, why urgent tasks win, and what research says.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Focusland">
+<meta property="og:url" content="https://focusland.co/eisenhower-matrix/">
+<meta property="og:title" content="The Eisenhower matrix: how to decide what to do first">
+<meta property="og:description" content="Sort your to-do list into four boxes and start with what matters.">
+<meta property="og:image" content="https://focusland.co/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://focusland.co/eisenhower-matrix/">
+<meta name="theme-color" content="#FFF7EA">
+<link rel="icon" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Eisenhower matrix: how to decide what to do first",
+  "description": "How the Eisenhower matrix works, why urgent tasks crowd out important ones, and how to use it in five minutes.",
+  "image": "https://focusland.co/img/og.png",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "mainEntityOfPage": "https://focusland.co/eisenhower-matrix/",
+  "author": { "@type": "Organization", "name": "Rosebud Studio", "url": "https://focusland.co/" },
+  "publisher": { "@type": "Organization", "name": "Rosebud Studio", "logo": { "@type": "ImageObject", "url": "https://focusland.co/img/icon.png" } }
+}
+</script>
+<style>
+  :root {
+    --ink:#3B2614; --cream:#FFF7EA; --white:#FFFFFF; --orange:#F4A340; --green:#9BD06E;
+    --coin:#F6C443; --sky:#BDE2F2; --soft:#E6D6C1; --muted:#5A3C22;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink); font-family:Nunito, system-ui, sans-serif; font-weight:700; line-height:1.55; }
+  h1, h2, h3 { font-family:Fredoka, system-ui, sans-serif; font-weight:700; line-height:1.1; margin:0; }
+  a { color:inherit; }
+  img { display:block; max-width:100%; }
+  .wrap { max-width:760px; margin:0 auto; }
+
+  /* Chunky button, like the app's */
+  .btn { display:inline-flex; align-items:center; gap:10px; padding:14px 24px; border:3px solid var(--ink); border-radius:18px;
+         background:var(--orange); color:var(--ink); font-family:Fredoka, sans-serif; font-weight:600; font-size:19px;
+         text-decoration:none; box-shadow:0 6px 0 var(--ink); transition:transform .08s, box-shadow .08s; }
+  .btn:hover { transform:translateY(2px); box-shadow:0 4px 0 var(--ink); }
+  .btn:active { transform:translateY(5px); box-shadow:0 1px 0 var(--ink); }
+
+  /* Header, like the app's: cream, full width, a brown line along the bottom */
+  header { background:var(--cream); border-bottom:3px solid var(--ink); padding:14px 16px; position:sticky; top:0; z-index:10; }
+  nav { max-width:1080px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; position:relative; }
+  .logo { display:flex; align-items:center; gap:10px; font-family:Fredoka, sans-serif; font-size:26px; text-decoration:none; }
+  .logo img { width:42px; height:42px; border-radius:11px; border:2.5px solid var(--ink); }
+  nav .links { display:flex; gap:20px; font-size:15px; }
+  nav .links a { text-decoration:none; }
+  nav .links a[aria-current] { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
+  .menubtn { display:none; width:46px; height:46px; border:3px solid var(--ink); border-radius:50%; background:var(--cream); color:var(--ink);
+             box-shadow:0 4px 0 var(--ink); padding:0; place-items:center; cursor:pointer; transition:transform .08s, box-shadow .08s; }
+  .menubtn:active { transform:translateY(3px); box-shadow:0 1px 0 var(--ink); }
+  .menubtn svg { width:22px; height:22px; }
+  .menu { position:absolute; top:58px; right:0; width:min(260px, calc(100vw - 32px)); display:flex; flex-direction:column; text-align:left;
+          background:var(--cream); border:3px solid var(--ink); border-radius:22px; box-shadow:0 6px 0 var(--ink); padding:8px; }
+  .menu[hidden] { display:none; }
+  .menu a { font-family:Fredoka, sans-serif; font-weight:600; font-size:20px; text-decoration:none; padding:12px 14px; border-radius:14px; }
+  .menu a + a { border-top:2px solid var(--soft); border-radius:0 0 14px 14px; }
+  .menu a:active { background:#F1E4D3; }
+  @media (max-width:820px) { nav .links { display:none; } .menubtn { display:grid; } }
+
+  main { padding:56px 16px 96px; }
+  .intro { display:flex; align-items:center; gap:22px; }
+  .intro img { width:120px; flex-shrink:0; }
+  h1 { font-size:clamp(40px, 7vw, 60px); }
+  .intro p { margin:8px 0 0; font-size:18px; color:var(--muted); }
+
+  .card { background:var(--white); border:3px solid var(--ink); border-radius:24px; box-shadow:0 6px 0 var(--ink); padding:22px; }
+  .contact { margin-top:36px; display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
+  .contact h2 { font-size:24px; }
+  .contact p { margin:4px 0 0; color:var(--muted); }
+
+  .contact { scroll-margin-top:96px; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn.white { background:var(--white); }
+  .email { color:var(--ink); word-break:break-all; }
+  .copy { font:inherit; font-size:14px; color:var(--ink); background:#F1E4D3; border:2px solid var(--ink); border-radius:999px; padding:1px 12px; margin-left:4px; cursor:pointer; }
+  h2.faqhead { font-size:30px; margin:56px 0 16px; }
+  .faq { display:flex; flex-direction:column; gap:14px; }
+  details { background:var(--white); border:3px solid var(--ink); border-radius:20px; box-shadow:0 4px 0 var(--ink); }
+  summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:14px;
+            padding:16px 18px; font-family:Fredoka, sans-serif; font-weight:600; font-size:19px; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:""; width:12px; height:12px; flex-shrink:0; border-right:3px solid var(--ink); border-bottom:3px solid var(--ink);
+                   margin-top:-6px; transform:rotate(45deg); transition:transform .15s; }
+  details[open] summary::after { margin-top:6px; transform:rotate(-135deg); }
+  details .a { border-top:2px solid var(--soft); margin:0 18px; padding:14px 0 18px; }
+  details .a p { margin:0; }
+  details .a p + p { margin-top:10px; }
+  .path { background:#F1E4D3; border-radius:8px; padding:1px 7px; white-space:nowrap; }
+
+  footer { background:var(--ink); color:var(--cream); padding:48px 16px 28px; font-size:15px; }
+  footer .wrap { max-width:1080px; }
+  .footgrid { display:grid; grid-template-columns:2fr 1fr 1fr; gap:32px; }
+  .footbrand .logo { color:var(--cream); }
+  .footbrand .logo img { border-color:var(--cream); }
+  .footbrand p { margin:10px 0 0; color:#E9DCC8; font-size:17px; }
+  .footcol { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
+  .footcol b { font-family:Fredoka, sans-serif; font-size:18px; margin-bottom:4px; }
+  .footcol a { color:#E9DCC8; text-decoration:none; }
+  .footcol a:hover { color:var(--cream); text-decoration:underline; }
+  .footbottom { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:44px; padding-top:18px; border-top:2px solid rgba(255,247,234,.18); color:#C9BBA6; font-size:14px; }
+  .verse { font-style:italic; }
+  @media (max-width:600px) { .footgrid { grid-template-columns:1fr 1fr; } .footbrand { grid-column:1 / -1; }
+    .intro { flex-direction:column; align-items:flex-start; gap:12px; } .intro img { width:110px; } .btns { width:100%; flex-direction:column; } .contact .btn { width:100%; justify-content:center; } }
+
+  .article { padding:48px 16px 96px; max-width:700px; }
+  .eyebrow { font-size:14px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:0 0 8px; }
+  .article h1 { font-size:clamp(34px, 6vw, 50px); }
+  .article .lede { font-size:20px; margin:18px 0 0; }
+  .article h2 { font-size:clamp(26px, 4vw, 32px); margin:48px 0 12px; }
+  .article h3 { font-size:21px; margin:26px 0 6px; }
+  .article p, .article li { font-size:18px; }
+  .article p { margin:0 0 14px; }
+  .article ul, .article ol { padding-left:22px; margin:0 0 14px; }
+  .article li { margin-bottom:10px; }
+  .article figure { margin:32px auto; max-width:440px; }
+  .card.cta { text-align:center; margin:40px 0 0; }
+  .card.cta h2 { margin:0 0 6px; }
+  .card.cta p { color:var(--muted); }
+  .byline { font-size:15px; color:var(--muted); margin:12px 0 0 !important; }
+  .article sup { font-size:.7em; line-height:0; }
+  .article sup a { text-decoration:none; color:var(--muted); padding:0 1px; }
+  .article p a, .sources a { text-decoration-thickness:2px; text-underline-offset:3px; }
+  .sources li { font-size:15px !important; color:var(--muted); word-break:break-word; scroll-margin-top:96px; }
+</style>
+<script src="/analytics.js"></script>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="logo" href="/"><img src="/img/icon.png" alt="">Focusland</a>
+    <div class="links"><a href="/#how">How it works</a><a href="/#rooms">Rooms</a><a href="/#plus">Focusland+</a><a href="/articles/">Articles</a><a href="/support.html">Support</a></div>
+    <button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="menu" id="menu" hidden><a href="/#how">How it works</a><a href="/#rooms">Rooms</a><a href="/#plus">Focusland+</a><a href="/articles/">Articles</a><a href="/support.html">Support</a></div>
+  </nav>
+</header>
+
+<main class="article wrap">
+  <p class="eyebrow"><a href="/articles/">Articles</a></p>
+  <h1>The Eisenhower matrix: how to decide what to do first</h1>
+  <p class="byline">By Rosebud Studio, the makers of Focusland. Updated December 2, 2026.</p>
+  <p class="lede">Some days your to-do list feels like a wall. Everything looks like it needs doing right now, so you pick the quickest, loudest thing and the big task waits another day. The Eisenhower matrix is a simple way to sort that list into four boxes, so you can see what actually matters and start there.</p>
+
+  <figure><img class="loop" data-base="/img/ArtEisenhower" src="/img/ArtEisenhower0.webp" alt="An orange cat sorting paper cards into four little colored baskets on a patch of grass" style="max-width:320px;margin:0 auto"></figure>
+
+  <h2>Where the idea comes from</h2>
+  <p>The matrix is named after Dwight D. Eisenhower, the US general and president. In a 1954 speech, he quoted a former college president who said he had two kinds of problems, the urgent and the important, and that the urgent ones were rarely important and the important ones were rarely urgent.<sup><a href="#s1">1</a></sup></p>
+  <p>Eisenhower never drew a grid himself, as far as anyone can tell. Later writers on time management turned that line into the two-by-two box most people know today. So think of it as a handy tool inspired by an old quote, not a method a president tested.</p>
+
+  <h2>The four boxes</h2>
+  <p>Draw a square and split it into four. One side asks "Is it important?" and the other asks "Is it urgent?" Important means it moves your real goals forward: your grade, your project, your health, the people you care about. Urgent means it has a near deadline or someone is waiting on it right now.</p>
+  <ul>
+    <li><strong>Important and urgent: do it now.</strong> The essay due tomorrow, the bill due today, a real emergency. These get your first focus block.</li>
+    <li><strong>Important, not urgent: plan it.</strong> Studying a little each day for the exam in three weeks, starting the big project early, exercise, sleep. This is the box that quietly shapes how your life goes.</li>
+    <li><strong>Urgent, not important: keep it small.</strong> Most notifications, some emails, small requests that feel pressing but don't move your goals. Batch them, shrink them, or hand them off if you can.</li>
+    <li><strong>Neither: drop it.</strong> Endless scrolling, reorganizing your notes app for the third time. You're allowed to let these go.</li>
+  </ul>
+
+  <h2>Why urgent things win, even when they shouldn't</h2>
+  <p>If the important stuff matters more, why do we keep doing the urgent stuff first? A set of experiments by Meng Zhu, Yang Yang and Christopher Hsee found what they called the "mere urgency effect." People often picked a task that only looked time-limited over a task with a clearly bigger payoff, even when the bigger payoff was right in front of them.<sup><a href="#s2">2</a></sup> The pull of urgency was stronger when people felt busy, and weaker when they were nudged to look at what each task would actually get them.</p>
+  <p>That's the quiet value of the matrix. It makes you stop for ten seconds and ask what each task gets you, which is exactly the kind of pause that weakens the urgency pull. These were mostly lab and online studies with small, made-up tasks, so they don't prove the matrix itself works. They do explain why your brain keeps reaching for the loud thing.</p>
+
+  <h2>Does planning like this actually help?</h2>
+  <p>The research on the Eisenhower matrix by name is thin. There's much more on time management in general, and it's encouraging. A large meta-analysis by Brad Aeon, Aïda Faber and Alexandra Panaccio, pooling many studies, found that time management was moderately linked to better job performance, better grades and better well-being, and to less distress.<sup><a href="#s3">3</a></sup> Those links were a bit stronger for well-being than for performance.</p>
+  <p>An older study of college students by Bruce Britton and Abraham Tesser found that short-range planning habits and attitudes toward time predicted their grades, and did so better than their SAT scores.<sup><a href="#s4">4</a></sup> It was one small group of students, and these are correlations, so planning may not be the only thing going on. Still, it points the same way: a few minutes of deciding what comes first seems worth it.</p>
+  <p>There's one more reason to sort your list. Work by E. J. Masicampo and Roy Baumeister found that unfinished goals tend to keep popping into your head and pull your attention away from what you're doing. Making a specific plan for those goals reduced that pull, even before the goals were done.<sup><a href="#s5">5</a></sup> Putting a task in the "plan it" box, with a time attached, is that kind of plan. It's related to the <a href="/zeigarnik-effect/">Zeigarnik effect</a>, the way unfinished tasks stick in your mind.</p>
+
+  <h2>How to use the matrix in five minutes</h2>
+  <p>You don't need an app or a special template. A sticky note works.</p>
+  <ol>
+    <li><strong>Dump everything.</strong> Write every task on your mind as a quick list. Don't sort yet.</li>
+    <li><strong>Ask two questions per task.</strong> "Will this matter in a month?" for important. "Does it need to happen in the next day or two?" for urgent. Put it in a box. Don't overthink it.</li>
+    <li><strong>Pick one "do it now" task.</strong> Just one. That's your first focus block.</li>
+    <li><strong>Give one "plan it" task a time.</strong> Pick a slot on your calendar for it, even 25 minutes. If you like planning your day in blocks, our guide to <a href="/time-blocking/">time blocking</a> shows how.</li>
+    <li><strong>Bundle the small urgent stuff.</strong> Answer the quick messages and chores in one short batch later, instead of letting them break up your focus all day.</li>
+  </ol>
+
+  <h2>Tips that make it stick</h2>
+  <ul>
+    <li><strong>Redo it often.</strong> Boxes change. A "plan it" task becomes "do it now" if you leave it long enough. A quick sort each morning or each Sunday keeps it honest.</li>
+    <li><strong>Watch the "plan it" box most.</strong> Students often live in the urgent boxes and wonder why exams feel like a crisis. A little time every day on important, not urgent work, like <a href="/spaced-repetition/">spaced repetition</a> for your classes, keeps it from turning urgent.</li>
+    <li><strong>Be kind about box four.</strong> Rest isn't box four. Sleep, breaks and time with friends are important. Box four is the stuff you don't even enjoy, like scrolling past the point of fun.</li>
+    <li><strong>Make the first step tiny.</strong> Knowing what matters doesn't make it easy to start. If you still stall, try the <a href="/two-minute-rule/">two-minute rule</a> or the tips in <a href="/how-to-stop-procrastinating/">how to stop procrastinating</a>.</li>
+    <li><strong>Keep the list short.</strong> If the "do it now" box has twelve things, some of them aren't really urgent. Move them.</li>
+  </ul>
+
+  <h2>Where the matrix falls short</h2>
+  <p>It's a thinking tool, not a rule. It won't tell you how long things take, and it can't make a hard task feel less hard. Some people find that sorting becomes its own way of putting things off, so give yourself five minutes, then stop sorting and start working. If you often feel unable to start anything at all, no matter how you sort it, that can be worth talking about with a doctor or counselor.</p>
+
+  <h2>Doing the important thing in Focusland</h2>
+  <p>Once you know your first task, Focusland helps you sit down and do it. You pick a cozy room, take a seat at a little table next to others, and type the task into the task box. Then you choose 25 minutes, 50 minutes or no timer and start a Focus round, with a Short break of 5 minutes and a Long break of 15 when you need them. Your task list sits right under the timer, so your "do it now" and "plan it" picks stay in view.</p>
+  <p>Finishing a session earns coins and keeps your daily streak, and coins unlock new rooms. If something truly urgent comes up mid-round, you can hold to give up and your streak stays safe.</p>
+  <figure><img class="loop" data-base="/img/StudyOrange" src="/img/StudyOrange0.webp" alt="An orange cat studying at a small table with a laptop"></figure>
+
+  <div class="card cta">
+    <h2>Pull up a chair.</h2>
+    <p>Focusland is coming soon to the App Store for iPhone.</p>
+    <a class="btn" href="/">See Focusland</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>What are the four quadrants of the Eisenhower matrix?</h3>
+  <p>Important and urgent (do it now), important but not urgent (plan it), urgent but not important (keep it small or hand it off), and neither (drop it).</p>
+  <h3>Is the Eisenhower matrix backed by research?</h3>
+  <p>Not much by name. Research on time management in general links it to better grades, work and well-being, and studies on the "mere urgency effect" show why urgent tasks tend to crowd out important ones. The matrix is a simple way to act on both.</p>
+  <h3>How do I know if something is important?</h3>
+  <p>Ask whether it will still matter in a month, and whether it moves a goal you care about. If the answer to both is no, it probably isn't important, even if it feels pressing.</p>
+  <h3>Can students use the Eisenhower matrix?</h3>
+  <p>Yes. It works well for juggling assignments, exams and everything else. Most students find the biggest win is giving the "plan it" box, like steady exam review, a regular time slot.</p>
+
+  <h2 id="sources">Sources</h2>
+  <ol class="sources">
+    <li id="s1">Eisenhower, D. D. (1954, August 19). Address at the Second Assembly of the World Council of Churches, Evanston, Illinois. The American Presidency Project. <a href="https://www.presidency.ucsb.edu/documents/address-the-second-assembly-the-world-council-churches-evanston-illinois">presidency.ucsb.edu</a></li>
+    <li id="s2">Zhu, M., Yang, Y., &amp; Hsee, C. K. (2018). The mere urgency effect. <i>Journal of Consumer Research</i>. <a href="https://doi.org/10.1093/jcr/ucy008">doi.org/10.1093/jcr/ucy008</a></li>
+    <li id="s3">Aeon, B., Faber, A., &amp; Panaccio, A. (2021). Does time management work? A meta-analysis. <i>PLOS ONE</i>, 16(1), e0245066. <a href="https://doi.org/10.1371/journal.pone.0245066">doi.org/10.1371/journal.pone.0245066</a></li>
+    <li id="s4">Britton, B. K., &amp; Tesser, A. (1991). Effects of time-management practices on college grades. <i>Journal of Educational Psychology</i>, 83(3), 405–410. <a href="https://doi.org/10.1037/0022-0663.83.3.405">doi.org/10.1037/0022-0663.83.3.405</a></li>
+    <li id="s5">Masicampo, E. J., &amp; Baumeister, R. F. (2011). Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals. <i>Journal of Personality and Social Psychology</i>, 101(4), 667–683. <a href="https://doi.org/10.1037/a0024192">doi.org/10.1037/a0024192</a></li>
+  </ol>
+</main>
+
+<footer>
+  <div class="wrap footgrid">
+    <div class="footbrand">
+      <a class="logo" href="/"><img src="/img/icon.png" alt="">Focusland</a>
+      <p>Never focus alone.</p>
+    </div>
+    <nav class="footcol" aria-label="Product">
+      <b>Focusland</b>
+      <a href="/#how">How it works</a>
+      <a href="/#rooms">Rooms</a>
+      <a href="/#plus">Focusland+</a>
+      <a href="/articles/">Articles</a>
+    </nav>
+    <nav class="footcol" aria-label="Help">
+      <b>Help</b>
+      <a href="/support.html">Support</a>
+      <a href="/support.html#contact">Contact</a>
+      <a href="https://dcardines-design.github.io/focusland-legal/">Privacy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
+      <a href="https://www.instagram.com/focusland.app/" rel="me">Instagram</a>
+    </nav>
+  </div>
+  <div class="wrap footbottom">
+    <span>© 2026 Focusland. Made with love by Rosebud Studio.</span>
+    <span class="verse">Matthew 6:34. Live it one day at a time, and trust God for tomorrow.</span>
+  </div>
+</footer>
+
+<script>
+  // Phone menu: the round button opens the links card; tapping a link or anywhere else closes it.
+  (function () {
+    var btn = document.querySelector('.menubtn'), menu = document.getElementById('menu');
+    function set(open) { menu.hidden = !open; btn.setAttribute('aria-expanded', open); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(menu.hidden); });
+    menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') set(false); });
+    document.addEventListener('click', function (e) { if (!menu.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  })();
+
+  // Plays each picture's 4 hand-drawn frames at 4 frames a second, like the app.
+  (function () {
+    var count = 0;
+    setInterval(function () {
+      document.querySelectorAll('img.loop').forEach(function (img) {
+        if (img._frame === undefined) {
+          img._frame = count++ % 4;
+          for (var k = 0; k < 4; k++) { new Image().src = img.dataset.base + k + '.webp'; }
+        }
+        img._frame = (img._frame + 1) % 4;
+        img.src = img.dataset.base + img._frame + '.webp';
+      });
+    }, 250);
+  })();
+</script>
+</body>
+</html>
