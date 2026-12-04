@@ -299,6 +299,92 @@
       "cover": "media/cover-toast.jpg",
       "posted_at": "2026-11-08T08:11+08:00",
       "media_id": "18091340306699637"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "am",
+      "kind": "carousel",
+      "files": [
+        "media/l-launch-01.jpg",
+        "media/l-launch-02.jpg",
+        "media/l-launch-03.jpg",
+        "media/l-launch-04.jpg",
+        "media/l-launch-05.jpg",
+        "media/l-launch-06.jpg",
+        "media/l-launch-07.jpg"
+      ],
+      "caption": "we made a whole app so you'd stop opening tiktok mid-essay. it's free. link in bio\n\n#bodydoubling #pomodoro #studywithme #studytok #studentlife #productivity #focus #studygram",
+      "posted": false
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "am",
+      "kind": "image",
+      "files": [
+        "media/m-phone-basket.jpg"
+      ],
+      "caption": "turns out the phone was the problem. who knew\n\n#phoneaddiction #studytips #studentlife #relatable #studytok #studygram #productivity #focus",
+      "posted": false
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "am",
+      "kind": "image",
+      "files": [
+        "media/m-quick-break.jpg"
+      ],
+      "caption": "the break was load-bearing\n\n#studybreak #procrastination #studentlife #relatable #studytok #studygram #productivity #focus",
+      "posted": false
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "pm",
+      "kind": "image",
+      "files": [
+        "media/ph-launch.jpg"
+      ],
+      "caption": "it's launch day on product hunt. a designer with zero coding experience built this one screen at a time. come say hi in the comments, link in bio\n\n#producthunt #indiedev #buildinpublic #bodydoubling #pomodoro #productivity #studytok #focus",
+      "posted": false
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "am",
+      "kind": "image",
+      "files": [
+        "media/m-same-sentence.jpg"
+      ],
+      "caption": "the words go in one eye and out the other\n\n#adhd #studentlife #relatable #studytok #studygram #focus #reading #productivity",
+      "posted": false
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "am",
+      "kind": "image",
+      "files": [
+        "media/m-three-weeks.jpg"
+      ],
+      "caption": "work fills the time you give it. we gave it 3 weeks\n\n#deadline #procrastination #studentlife #relatable #studytok #studygram #productivity #focus",
+      "posted": false
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "am",
+      "kind": "image",
+      "files": [
+        "media/m-streak.jpg"
+      ],
+      "caption": "consistency is just stubbornness with a calendar\n\n#streak #studyhabits #studentlife #relatable #studytok #studygram #productivity #focus",
+      "posted": false
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "am",
+      "kind": "image",
+      "files": [
+        "media/m-study-date.jpg"
+      ],
+      "caption": "friends join free. talking is optional and honestly discouraged\n\n#studydate #bodydoubling #studywithme #studentlife #studytok #studygram #productivity #focus",
+      "posted": false
     }
   ]
 }
