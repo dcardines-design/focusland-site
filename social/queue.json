@@ -395,142 +395,156 @@
     {
       "date": "2026-12-13",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-two-minute.jpg"
+        "media/fl-12-13-r7.mp4"
       ],
-      "caption": "the clock has to be on a round number. those are the rules\n\n#procrastination #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "the sunday reset, but it's one thing and it actually happens\n\nwhat's the one thing\n\n#sundayreset #studywithme #pomodoro #bodydoubling",
+      "posted": false,
+      "cover": "media/fl-12-13-r7-cover.jpg"
     },
     {
       "date": "2026-12-14",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-urgent.jpg"
+        "media/fl-12-14-c1-study-plan.mp4"
       ],
-      "caption": "the planning was the work. right?\n\n#todolist #studyaesthetic #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "4:30 is basically tomorrow anyway\n\n#procrastination #studymotivation #studentlife #focustimer",
+      "posted": false,
+      "cover": "media/fl-12-14-c1-study-plan-cover.jpg"
     },
     {
       "date": "2026-12-15",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-fresh-start.jpg"
+        "media/fl-12-15-r1.mp4"
       ],
-      "caption": "how many pages did yours last. be honest\n\n#newsemester #stationery #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "the hard part is the first 4 minutes. after that it's just a timer\n\n#studywithme #morningroutine #pomodoro #bodydoubling",
+      "posted": false,
+      "cover": "media/fl-12-15-r1-cover.jpg"
     },
     {
       "date": "2026-12-16",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-unfinished.jpg"
+        "media/fl-12-16-c2-facetime.mp4"
       ],
-      "caption": "the brain saves everything for 2am\n\n#overthinking #3am #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "it has a name. body doubling. send this to your facetime person\n\n#bodydoubling #studybuddy #studentlife #focus",
+      "posted": false,
+      "cover": "media/fl-12-16-c2-facetime-cover.jpg"
     },
     {
       "date": "2026-12-17",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-one-hour.jpg"
+        "media/fl-12-17-r5.mp4"
       ],
-      "caption": "productivity starts after the desktop is clean. it is never clean\n\n#procrastination #laptop #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "phone face down is a personality trait this week\n\n#finalsweek #studywithme #pomodoro #studymotivation",
+      "posted": false,
+      "cover": "media/fl-12-17-r5-cover.jpg"
     },
     {
       "date": "2026-12-18",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-finals-setup.jpg"
+        "media/fl-12-18-c5-finals.mp4"
       ],
-      "caption": "send this to them. finals week goes better with someone sitting next to you. link in bio\n\n#finalsweek #studybuddy #bodydoubling #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "number 4 exists. it's the rainy library\n\n#finalsweek #studyaesthetic #rainyday #library",
+      "posted": false,
+      "cover": "media/fl-12-18-c5-finals-cover.jpg"
     },
     {
       "date": "2026-12-19",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-lofi.jpg"
+        "media/fl-12-19-r2.mp4"
       ],
-      "caption": "drop your study playlist. for research purposes\n\n#lofi #studymusic #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "you don't need a coffee shop. you need someone else working\n\n#studywithme #bodydoubling #wfh #focus",
+      "posted": false,
+      "cover": "media/fl-12-19-r2-cover.jpg"
     },
     {
       "date": "2026-12-20",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-wfh.jpg"
+        "media/fl-12-20-c3-instead.mp4"
       ],
-      "caption": "which day are you on\n\n#wfh #remotework #workfromhome #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "the stapler video was 40 minutes and i watched all of it\n\n#procrastination #essay #studentlife",
+      "posted": false,
+      "cover": "media/fl-12-20-c3-instead-cover.jpg"
     },
     {
       "date": "2026-12-21",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-alone.jpg"
+        "media/fl-12-21-r4.mp4"
       ],
-      "caption": "it's called body doubling. other people working makes you work. no café needed, link in bio\n\n#bodydoubling #adhd #studywithme #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "coastal grounds. about 12 sessions in\n\n#studywithme #beachvibes #pomodoro #focustimer",
+      "posted": false,
+      "cover": "media/fl-12-21-r4-cover.jpg"
     },
     {
       "date": "2026-12-22",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-one-episode.jpg"
+        "media/fl-12-22-c4-liked.mp4"
       ],
-      "caption": "the reward system has been compromised\n\n#procrastination #snacks #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "the notification gave it away 💀\n\n#studentlife #procrastination #lockin",
+      "posted": false,
+      "cover": "media/fl-12-22-c4-liked-cover.jpg"
     },
     {
       "date": "2026-12-23",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-real-rest.jpg"
+        "media/fl-12-23-r3.mp4"
       ],
-      "caption": "it came on the trip. it just did not come out of the bag\n\n#holidays #holidaybreak #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "the rain doesn't stop and neither does the timer\n\n#rainyday #studywithme #darkacademia #library",
+      "posted": false,
+      "cover": "media/fl-12-23-r3-cover.jpg"
     },
     {
       "date": "2026-12-24",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-dec-24.jpg"
+        "media/fl-12-24-c6-group-chat.mp4"
       ],
-      "caption": "say it with a smile and pass the potatoes\n\n#christmaseve #holidays #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "every group chat has one. it might be you\n\n#groupproject #studygroup #studentlife",
+      "posted": false,
+      "cover": "media/fl-12-24-c6-group-chat-cover.jpg"
     },
     {
       "date": "2026-12-25",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-dec-25.jpg"
+        "media/fl-12-25-r6.mp4"
       ],
-      "caption": "merry christmas. the rooms are open if you need somewhere quiet\n\n#merrychristmas #holidays #bodydoubling #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "merry christmas. the rooms are open all day\n\n#christmas #quietday #studywithme",
+      "posted": false,
+      "cover": "media/fl-12-25-r6-cover.jpg"
     },
     {
       "date": "2026-12-26",
       "slot": "am",
-      "kind": "image",
+      "kind": "reel",
       "files": [
-        "media/n-resolutions.jpg"
+        "media/fl-12-26-c7-goals.mp4"
       ],
-      "caption": "consistency, technically\n\n#newyearresolutions #2027goals #studentlife #relatable #studytok #studygram #productivity #focus",
-      "posted": false
+      "caption": "number 3 will not be happening\n\n#2027goals #newyearresolutions #notesapp",
+      "posted": false,
+      "cover": "media/fl-12-26-c7-goals-cover.jpg"
     }
   ]
 }
