@@ -263,11 +263,8 @@
   </nav>
   <h1>Never focus alone.</h1>
   <p class="lede">A cozy focus timer. Pick a room, sit down, and get things done next to others.</p>
-  <form class="wl" data-note="heroNote" novalidate>
-    <input type="email" name="email" placeholder="Your email, for launch day" autocomplete="email" required aria-label="Your email" id="heroEmail">
-    <button class="btn" type="submit">Tell me</button>
-  </form>
-  <p class="soon" id="heroNote">Coming soon on iPhone. Free, no ads, no account needed.</p>
+  <a class="btn" href="https://apps.apple.com/app/id6826302927" data-spot="hero"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.3-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.67-.92 2.66.97.07 1.96-.5 2.56-1.21z"/></svg>Get it on the App Store</a>
+  <p class="soon">Free on iPhone. No ads, no account needed.</p>
   <div class="studiers" aria-label="Cats focusing at their tables, with their timers and tasks">
     <div class="spot solo"><img class="loop" data-base="img/StudyTabby" src="img/StudyTabby0.webp" alt="A tabby cat studying at its own little table"><div class="seat far focus" style="left:60.8%;top:-9.8%" data-t="42:29" data-cc="JP" data-task="Designing a logo"></div></div>
     <div class="spot duo"><img class="loop" data-base="img/DuoA" src="img/DuoA0.webp" alt="Two cats studying at a table for two"><div class="seat far focus" style="left:55.6%;top:-6.6%" data-t="18:07" data-cc="BR" data-task="Learning Japanese"></div><div class="seat near focus" style="left:47.2%;top:104%" data-t="33:30" data-cc="FR" data-task="Editing a podcast"></div></div>
@@ -396,12 +393,9 @@
   <div class="ctacard">
     <img class="ctaart loop" data-base="img/CtaChair" src="img/CtaChair0.webp" alt="An orange cat pulling out a seat for you at its table">
     <h2>Pull up a chair.</h2>
-    <p>Focusland is coming soon to the App Store for iPhone. Leave your email and we'll tell you the day it's out.</p>
-    <form class="wl" data-note="wlnote" novalidate>
-      <input type="email" name="email" placeholder="you@email.com" autocomplete="email" required aria-label="Your email" id="ctaEmail">
-      <button class="btn" type="submit">Tell me</button>
-    </form>
-    <p class="wlnote" id="wlnote">One email when it launches. No spam. Also on <a href="https://www.producthunt.com/products/focusland">Product Hunt</a>.</p>
+    <p>Focusland is free on the App Store for iPhone. Pick a room and sit down.</p>
+    <a class="btn" href="https://apps.apple.com/app/id6826302927" data-spot="bottom"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.3-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.67-.92 2.66.97.07 1.96-.5 2.56-1.21z"/></svg>Get it on the App Store</a>
+    <p class="wlnote">Also on <a href="https://www.producthunt.com/products/focusland">Product Hunt</a>.</p>
   </div>
 </section>
 
@@ -587,31 +581,10 @@
     build('garden');
   })();
 
-  // Waitlist form: saves the email through Supabase's join_waitlist function (the public key can only add, never read).
-  (function () {
-    document.querySelectorAll('form.wl').forEach(function (form) {
-      var note = document.getElementById(form.dataset.note), spot = form.closest('.hero') ? 'hero' : 'bottom';
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var email = form.email.value.trim(), btn = form.querySelector('button');
-        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { note.textContent = 'That email looks off. Try again?'; form.email.focus(); return; }
-        btn.disabled = true; btn.textContent = 'Saving...';
-        var src = new URLSearchParams(location.search).get('ref') || document.referrer.replace(/^https?:\/\//, '').split('/')[0] || 'direct';
-        fetch('https://rdhkkeaubawmeoxsgmkw.supabase.co/rest/v1/rpc/join_waitlist', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', apikey: 'sb_publishable_XxSwtAkG8olAO7lU1dzEww_bAWVVea5' },
-          body: JSON.stringify({ p_email: email, p_source: src })
-        }).then(function (r) { return r.ok ? r.json() : false; }).then(function (ok) {
-          if (!ok) throw 0;
-          document.querySelectorAll('form.wl').forEach(function (f) { f.outerHTML = '<p class="wldone">You\'re on the list. See you at the table.</p>'; });
-          if (window.posthog) posthog.capture('joined waitlist', { source: src, spot: spot });
-        }).catch(function () {
-          btn.disabled = false; btn.textContent = 'Tell me';
-          note.textContent = 'Something went wrong. Try again in a moment?';
-        });
-      });
-    });
-  })();
+  // App Store buttons: note which spot sent people to the App Store.
+  document.querySelectorAll('a[data-spot]').forEach(function (a) {
+    a.addEventListener('click', function () { if (window.posthog) posthog.capture('app store click', { spot: a.dataset.spot }); });
+  });
 </script>
 </body>
 </html>
