@@ -350,7 +350,9 @@
         "media/ph-launch.jpg"
       ],
       "caption": "it's launch day on product hunt. come say hi in the comments, link in bio\n\n#producthunt #indiedev #buildinpublic #bodydoubling #pomodoro #productivity #studytok #focus",
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-08T20:02+08:00",
+      "media_id": "18109135343202335"
     },
     {
       "date": "2026-12-09",
