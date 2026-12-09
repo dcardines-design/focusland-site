@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where to Study: Same Spot Every Day, or Mix It Up? | Focusland</title>
+<meta name="description" content="Should you study in one place or switch it up? What research on context and memory says, and a simple plan for where to learn, quiz and review.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Focusland">
+<meta property="og:url" content="https://focusland.co/where-to-study/">
+<meta property="og:title" content="Where to study: same spot every day, or mix it up?">
+<meta property="og:description" content="What memory research says about studying in one place versus many, and a simple plan to use.">
+<meta property="og:image" content="https://focusland.co/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://focusland.co/where-to-study/">
+<meta name="theme-color" content="#FFF7EA">
+<link rel="icon" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Where to study: same spot every day, or mix it up?",
+  "description": "Should you study in one place or switch it up? What research on context and memory says, and a simple plan for where to learn, quiz and review.",
+  "image": "https://focusland.co/img/og.png",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "mainEntityOfPage": "https://focusland.co/where-to-study/",
+  "author": { "@type": "Organization", "name": "Rosebud Studio", "url": "https://focusland.co/" },
+  "publisher": { "@type": "Organization", "name": "Rosebud Studio", "logo": { "@type": "ImageObject", "url": "https://focusland.co/img/icon.png" } }
+}
+</script>
+<style>
+  :root {
+    --ink:#3B2614; --cream:#FFF7EA; --white:#FFFFFF; --orange:#F4A340; --green:#9BD06E;
+    --coin:#F6C443; --sky:#BDE2F2; --soft:#E6D6C1; --muted:#5A3C22;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink); font-family:Nunito, system-ui, sans-serif; font-weight:700; line-height:1.55; }
+  h1, h2, h3 { font-family:Fredoka, system-ui, sans-serif; font-weight:700; line-height:1.1; margin:0; }
+  a { color:inherit; }
+  img { display:block; max-width:100%; }
+  .wrap { max-width:760px; margin:0 auto; }
+
+  /* Chunky button, like the app's */
+  .btn { display:inline-flex; align-items:center; gap:10px; padding:14px 24px; border:3px solid var(--ink); border-radius:18px;
+         background:var(--orange); color:var(--ink); font-family:Fredoka, sans-serif; font-weight:600; font-size:19px;
+         text-decoration:none; box-shadow:0 6px 0 var(--ink); transition:transform .08s, box-shadow .08s; }
+  .btn:hover { transform:translateY(2px); box-shadow:0 4px 0 var(--ink); }
+  .btn:active { transform:translateY(5px); box-shadow:0 1px 0 var(--ink); }
+
+  /* Header, like the app's: cream, full width, a brown line along the bottom */
+  header { background:var(--cream); border-bottom:3px solid var(--ink); padding:14px 16px; position:sticky; top:0; z-index:10; }
+  nav { max-width:1080px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; position:relative; }
+  .logo { display:flex; align-items:center; gap:10px; font-family:Fredoka, sans-serif; font-size:26px; text-decoration:none; }
+  .logo img { width:42px; height:42px; border-radius:11px; border:2.5px solid var(--ink); }
+  nav .links { display:flex; gap:20px; font-size:15px; }
+  nav .links a { text-decoration:none; }
+  nav .links a[aria-current] { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
+  .menubtn { display:none; width:46px; height:46px; border:3px solid var(--ink); border-radius:50%; background:var(--cream); color:var(--ink);
+             box-shadow:0 4px 0 var(--ink); padding:0; place-items:center; cursor:pointer; transition:transform .08s, box-shadow .08s; }
+  .menubtn:active { transform:translateY(3px); box-shadow:0 1px 0 var(--ink); }
+  .menubtn svg { width:22px; height:22px; }
+  .menu { position:absolute; top:58px; right:0; width:min(260px, calc(100vw - 32px)); display:flex; flex-direction:column; text-align:left;
+          background:var(--cream); border:3px solid var(--ink); border-radius:22px; box-shadow:0 6px 0 var(--ink); padding:8px; }
+  .menu[hidden] { display:none; }
+  .menu a { font-family:Fredoka, sans-serif; font-weight:600; font-size:20px; text-decoration:none; padding:12px 14px; border-radius:14px; }
+  .menu a + a { border-top:2px solid var(--soft); border-radius:0 0 14px 14px; }
+  .menu a:active { background:#F1E4D3; }
+  @media (max-width:820px) { nav .links { display:none; } .menubtn { display:grid; } }
+
+  main { padding:56px 16px 96px; }
+  .intro { display:flex; align-items:center; gap:22px; }
+  .intro img { width:120px; flex-shrink:0; }
+  h1 { font-size:clamp(40px, 7vw, 60px); }
+  .intro p { margin:8px 0 0; font-size:18px; color:var(--muted); }
+
+  .card { background:var(--white); border:3px solid var(--ink); border-radius:24px; box-shadow:0 6px 0 var(--ink); padding:22px; }
+  .contact { margin-top:36px; display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
+  .contact h2 { font-size:24px; }
+  .contact p { margin:4px 0 0; color:var(--muted); }
+
+  .contact { scroll-margin-top:96px; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn.white { background:var(--white); }
+  .email { color:var(--ink); word-break:break-all; }
+  .copy { font:inherit; font-size:14px; color:var(--ink); background:#F1E4D3; border:2px solid var(--ink); border-radius:999px; padding:1px 12px; margin-left:4px; cursor:pointer; }
+  h2.faqhead { font-size:30px; margin:56px 0 16px; }
+  .faq { display:flex; flex-direction:column; gap:14px; }
+  details { background:var(--white); border:3px solid var(--ink); border-radius:20px; box-shadow:0 4px 0 var(--ink); }
+  summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:14px;
+            padding:16px 18px; font-family:Fredoka, sans-serif; font-weight:600; font-size:19px; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:""; width:12px; height:12px; flex-shrink:0; border-right:3px solid var(--ink); border-bottom:3px solid var(--ink);
+                   margin-top:-6px; transform:rotate(45deg); transition:transform .15s; }
+  details[open] summary::after { margin-top:6px; transform:rotate(-135deg); }
+  details .a { border-top:2px solid var(--soft); margin:0 18px; padding:14px 0 18px; }
+  details .a p { margin:0; }
+  details .a p + p { margin-top:10px; }
+  .path { background:#F1E4D3; border-radius:8px; padding:1px 7px; white-space:nowrap; }
+
+  footer { background:var(--ink); color:var(--cream); padding:48px 16px 28px; font-size:15px; }
+  footer .wrap { max-width:1080px; }
+  .footgrid { display:grid; grid-template-columns:2fr 1fr 1fr; gap:32px; }
+  .footbrand .logo { color:var(--cream); }
+  .footbrand .logo img { border-color:var(--cream); }
+  .footbrand p { margin:10px 0 0; color:#E9DCC8; font-size:17px; }
+  .footcol { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
+  .footcol b { font-family:Fredoka, sans-serif; font-size:18px; margin-bottom:4px; }
+  .footcol a { color:#E9DCC8; text-decoration:none; }
+  .footcol a:hover { color:var(--cream); text-decoration:underline; }
+  .footbottom { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:44px; padding-top:18px; border-top:2px solid rgba(255,247,234,.18); color:#C9BBA6; font-size:14px; }
+  .verse { font-style:italic; }
+  @media (max-width:600px) { .footgrid { grid-template-columns:1fr 1fr; } .footbrand { grid-column:1 / -1; }
+    .intro { flex-direction:column; align-items:flex-start; gap:12px; } .intro img { width:110px; } .btns { width:100%; flex-direction:column; } .contact .btn { width:100%; justify-content:center; } }
+
+  .article { padding:48px 16px 96px; max-width:700px; }
+  .eyebrow { font-size:14px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:0 0 8px; }
+  .article h1 { font-size:clamp(34px, 6vw, 50px); }
+  .article .lede { font-size:20px; margin:18px 0 0; }
+  .article h2 { font-size:clamp(26px, 4vw, 32px); margin:48px 0 12px; }
+  .article h3 { font-size:21px; margin:26px 0 6px; }
+  .article p, .article li { font-size:18px; }
+  .article p { margin:0 0 14px; }
+  .article ul, .article ol { padding-left:22px; margin:0 0 14px; }
+  .article li { margin-bottom:10px; }
+  .article figure { margin:32px auto; max-width:440px; }
+  .card.cta { text-align:center; margin:40px 0 0; }
+  .card.cta h2 { margin:0 0 6px; }
+  .card.cta p { color:var(--muted); }
+  .byline { font-size:15px; color:var(--muted); margin:12px 0 0 !important; }
+  .article sup { font-size:.7em; line-height:0; }
+  .article sup a { text-decoration:none; color:var(--muted); padding:0 1px; }
+  .article p a, .sources a { text-decoration-thickness:2px; text-underline-offset:3px; }
+  .sources li { font-size:15px !important; color:var(--muted); word-break:break-word; scroll-margin-top:96px; }
+</style>
+<script src="/analytics.js"></script>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="logo" href="/"><img src="/img/icon.png" alt="">Focusland</a>
+    <div class="links"><a href="/#how">How it works</a><a href="/#rooms">Rooms</a><a href="/#plus">Focusland+</a><a href="/articles/">Articles</a><a href="/support.html">Support</a></div>
+    <button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="menu" id="menu" hidden><a href="/#how">How it works</a><a href="/#rooms">Rooms</a><a href="/#plus">Focusland+</a><a href="/articles/">Articles</a><a href="/support.html">Support</a></div>
+  </nav>
+</header>
+
+<main class="article wrap">
+  <p class="eyebrow"><a href="/articles/">Articles</a></p>
+  <h1>Where to study: same spot every day, or mix it up?</h1>
+  <p class="byline">By Rosebud Studio, the makers of Focusland. Updated December 9, 2026.</p>
+  <p class="lede">You've probably heard both tips. "Pick one study spot and stick to it" and "change where you study so you remember more." They sound like opposites, and the research behind them is real. The good news is they don't really clash. Which one helps you depends on what you're studying for and how you're studying.</p>
+
+  <figure><img class="loop" data-base="/img/ArtStudySpot" src="/img/ArtStudySpot0.webp" alt="An orange tabby cat reading a green book on a yellow cushion, with a plant and a little lamp beside it" style="max-width:320px;margin:0 auto"></figure>
+
+  <h2>Your brain remembers the room, too</h2>
+  <p>When you learn something, your memory doesn't only store the fact. It also picks up bits of the place around it: the light, the sounds, the chair, the view out the window. Later, being back in that place can act like a little hint that helps the memory come back. Psychologists call this context-dependent memory.</p>
+  <p>The most famous test of this used scuba divers. In a 1975 study, Duncan Godden and Alan Baddeley had divers learn lists of words either on the beach or underwater, then recall them on land or underwater. The divers remembered more when they were tested in the same place they had learned the words.<sup><a href="#s1">1</a></sup></p>
+  <p>Students see a smaller version of the same thing. In one study, students read an article either in quiet or with background noise, then took a test in quiet or noise. They did better when the test conditions matched the reading conditions.<sup><a href="#s2">2</a></sup></p>
+
+  <h2>So why mix it up?</h2>
+  <p>Here's the twist. If one place becomes the main hint for a memory, the memory can lean on that place. Take the place away and the hint is gone.</p>
+  <p>In a classic study by Steven Smith, Arthur Glenberg and Robert Bjork, some students studied a list of words twice in the same room, and others studied it once in each of two very different rooms. When everyone was tested later in a new, neutral room, the students who had studied in two rooms remembered more.<sup><a href="#s3">3</a></sup> Learning in more than one place seemed to tie the memory to more hints, so it held up better somewhere new.</p>
+  <p>Most of the time, you won't take your exam at your desk or use what you learned in the café where you learned it. That's the case for changing things up.</p>
+
+  <h2>How big is the effect, honestly?</h2>
+  <p>Smaller than the diver story makes it sound. A review that pooled dozens of experiments found that the effect of place on memory is real, but modest.<sup><a href="#s4">4</a></sup> It also shrank in two situations that matter a lot for studying:</p>
+  <ul>
+    <li><strong>When people pictured the learning place.</strong> Simply imagining the room where you studied brought back much of the benefit, even in a different room.</li>
+    <li><strong>When other cues did the job.</strong> When the material itself was well learned and meaningful, the room mattered less.</li>
+  </ul>
+  <p>So where you study is a small lever. How you study, like testing yourself and spacing your sessions, is a much bigger one. If you only change one thing, change that.</p>
+
+  <h2>Change places for rereading, not for first quizzes</h2>
+  <p>A newer study adds a useful wrinkle. Megan Imundo and colleagues had people study a word list, then come back two days later in either the same room or a new one. Some reread the list. Others tried to recall it from memory. Two days after that, everyone was tested in another new place.<sup><a href="#s5">5</a></sup></p>
+  <p>Rereading in a new place didn't hurt, and in one experiment it helped. But recalling from memory in a new place made recall worse, and that dip carried over to the final test. The new room seemed to make the practice recall harder, so people pulled up less and had less to build on.</p>
+  <p>This is one study with word lists, so take it as a hint, not a rule. Still, it suggests a simple plan: do your first rounds of <a href="/active-recall/">self-testing</a> somewhere familiar, and save new spots for review and rereading, or for later quizzes once the material feels solid.</p>
+
+  <h2>A simple plan you can use</h2>
+  <ul>
+    <li><strong>Have a home base.</strong> One reliable spot where you do most first-time learning and early quizzing. A set place can also make starting feel easier.</li>
+    <li><strong>Add one or two other spots for review.</strong> A library table, a café, the kitchen, a bench outside. Rotate them when you go back over material you already know a bit.</li>
+    <li><strong>If you know where the exam is, practice like it.</strong> Quiet room, no music, a desk, a timer. If you can study in the exam room or one like it, do.</li>
+    <li><strong>If you don't know, spread out.</strong> For things you need to use anywhere, like a language or a skill for work, learning in a few places is the safer bet.</li>
+    <li><strong>Picture your study spot during the test.</strong> If your mind goes blank, close your eyes for a moment and imagine where you learned it. It's free and the research says it can help.</li>
+    <li><strong>Keep sound the same if you can.</strong> If you'll be tested in silence, do some of your studying in silence too, even if you like <a href="/best-sounds-for-focus/">background sounds</a> for most sessions.</li>
+  </ul>
+  <p>And remember the bigger levers. Spreading your sessions over days instead of one long night does far more than any room. Our guide to <a href="/how-to-study-for-exams-without-cramming/">studying for exams without cramming</a> shows how to plan that.</p>
+
+  <h2>What about distractions?</h2>
+  <p>A new spot only helps if you can actually focus there. A busy café can be great for one person and a total loss for another. Pick places where your phone can go out of reach and the noise is steady rather than sudden. If a spot keeps pulling you away from the work, it's not a good study spot, no matter what any memory study says.</p>
+
+  <h2>Where Focusland fits</h2>
+  <p>Focusland is a cozy focus timer with rooms you can study in. You pick a room, sit down at a little table next to others, write the task you're on, and start a 25 minute, 50 minute or no-timer session. There's a Focus mode, a 5 minute Short break and a 15 minute Long break. Finishing sessions earns coins and keeps your daily streak, and coins unlock new rooms like Coastal Grounds and Rainy Library, each with its own look and sounds. If you need to stop, Hold to Give Up keeps your streak safe.</p>
+  <p>To be clear, no study has tested whether switching rooms on a phone screen helps memory the way switching real rooms does. What it can do is give your home-base routine a familiar feel, and give you a change of scene when you want one.</p>
+  <figure><img class="loop" data-base="/img/HowMap" src="/img/HowMap0.webp" alt="A cat looking at a map of different rooms"></figure>
+
+  <div class="card cta">
+    <h2>Pull up a chair.</h2>
+    <p>Focusland is free on the App Store for iPhone.</p>
+    <a class="btn" href="https://apps.apple.com/app/id6826302927">Get it on the App Store</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>Is it better to study in the same place every day?</h3>
+  <p>A steady spot makes it easier to start and works well for first-time learning. For review, adding a second or third spot can help memories hold up in new places, like the exam room.</p>
+  <h3>Should I study where I'll take the exam?</h3>
+  <p>If you can, it may help a little, since matching places gives your memory extra hints. If you can't, practicing in similar conditions (quiet, a desk, timed) is the next best thing.</p>
+  <h3>Does studying in bed hurt memory?</h3>
+  <p>There's no strong research on beds and memory in particular. The bigger risk is getting sleepy or distracted, so most people focus better at a table.</p>
+  <h3>Does changing study spots really make a big difference?</h3>
+  <p>No, it's a small effect. Testing yourself and spacing out your sessions matter much more. Think of your study spot as a nice extra, not the main plan.</p>
+
+  <h2 id="sources">Sources</h2>
+  <ol class="sources">
+    <li id="s1">Godden, D. R., &amp; Baddeley, A. D. (1975). Context-dependent memory in two natural environments: On land and underwater. <i>British Journal of Psychology</i>, 66(3), 325–331. <a href="https://doi.org/10.1111/j.2044-8295.1975.tb01468.x">doi.org/10.1111/j.2044-8295.1975.tb01468.x</a></li>
+    <li id="s2">Grant, H. M., Bredahl, L. C., Clay, J., Ferrie, J., Groves, J. E., McDorman, T. A., &amp; Dark, V. J. (1998). Context-dependent memory for meaningful material: Information for students. <i>Applied Cognitive Psychology</i>, 12(6), 617–623. <a href="https://doi.org/10.1002/(SICI)1099-0720(199812)12:6%3C617::AID-ACP542%3E3.0.CO;2-5">doi.org/10.1002/(SICI)1099-0720(199812)12:6&lt;617::AID-ACP542&gt;3.0.CO;2-5</a></li>
+    <li id="s3">Smith, S. M., Glenberg, A., &amp; Bjork, R. A. (1978). Environmental context and human memory. <i>Memory &amp; Cognition</i>, 6(4), 342–353. <a href="https://doi.org/10.3758/BF03197465">doi.org/10.3758/BF03197465</a></li>
+    <li id="s4">Smith, S. M., &amp; Vela, E. (2001). Environmental context-dependent memory: A review and meta-analysis. <i>Psychonomic Bulletin &amp; Review</i>, 8(2), 203–220. <a href="https://doi.org/10.3758/BF03196157">doi.org/10.3758/BF03196157</a></li>
+    <li id="s5">Imundo, M. N., Pan, S. C., Bjork, E. L., &amp; Bjork, R. A. (2021). Where and how to learn: The interactive benefits of contextual variation, restudying, and retrieval practice for learning. <i>Quarterly Journal of Experimental Psychology</i>, 74(3), 413–424. <a href="https://doi.org/10.1177/1747021820968483">doi.org/10.1177/1747021820968483</a></li>
+  </ol>
+</main>
+
+<footer>
+  <div class="wrap footgrid">
+    <div class="footbrand">
+      <a class="logo" href="/"><img src="/img/icon.png" alt="">Focusland</a>
+      <p>Never focus alone.</p>
+    </div>
+    <nav class="footcol" aria-label="Product">
+      <b>Focusland</b>
+      <a href="/#how">How it works</a>
+      <a href="/#rooms">Rooms</a>
+      <a href="/#plus">Focusland+</a>
+      <a href="/articles/">Articles</a>
+    </nav>
+    <nav class="footcol" aria-label="Help">
+      <b>Help</b>
+      <a href="/support.html">Support</a>
+      <a href="/support.html#contact">Contact</a>
+      <a href="https://dcardines-design.github.io/focusland-legal/">Privacy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
+      <a href="https://www.instagram.com/focusland.app/" rel="me">Instagram</a>
+    </nav>
+  </div>
+  <div class="wrap footbottom">
+    <span>© 2026 Focusland. Made with love by Rosebud Studio.</span>
+    <span class="verse">Matthew 6:34. Live it one day at a time, and trust God for tomorrow.</span>
+  </div>
+</footer>
+
+<script>
+  // Phone menu: the round button opens the links card; tapping a link or anywhere else closes it.
+  (function () {
+    var btn = document.querySelector('.menubtn'), menu = document.getElementById('menu');
+    function set(open) { menu.hidden = !open; btn.setAttribute('aria-expanded', open); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(menu.hidden); });
+    menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') set(false); });
+    document.addEventListener('click', function (e) { if (!menu.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  })();
+
+  // Plays each picture's 4 hand-drawn frames at 4 frames a second, like the app.
+  (function () {
+    var count = 0;
+    setInterval(function () {
+      document.querySelectorAll('img.loop').forEach(function (img) {
+        if (img._frame === undefined) {
+          img._frame = count++ % 4;
+          for (var k = 0; k < 4; k++) { new Image().src = img.dataset.base + k + '.webp'; }
+        }
+        img._frame = (img._frame + 1) % 4;
+        img.src = img.dataset.base + img._frame + '.webp';
+      });
+    }, 250);
+  })();
+</script>
+</body>
+</html>
