@@ -410,8 +410,10 @@
         "media/fl-12-13-r7.mp4"
       ],
       "caption": "the sunday reset, but it's one thing and it actually happens\n\nwhat's the one thing\n\n#sundayreset #studywithme #pomodoro #bodydoubling",
-      "posted": false,
-      "cover": "media/fl-12-13-r7-cover.jpg"
+      "posted": true,
+      "cover": "media/fl-12-13-r7-cover.jpg",
+      "posted_at": "2026-12-13T08:11+08:00",
+      "media_id": "18117203237239268"
     },
     {
       "date": "2026-12-14",
