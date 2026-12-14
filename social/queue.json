@@ -423,8 +423,10 @@
         "media/fl-12-14-c1-study-plan.mp4"
       ],
       "caption": "4:30 is basically tomorrow anyway\n\n#procrastination #studymotivation #studentlife #focustimer",
-      "posted": false,
-      "cover": "media/fl-12-14-c1-study-plan-cover.jpg"
+      "posted": true,
+      "cover": "media/fl-12-14-c1-study-plan-cover.jpg",
+      "posted_at": "2026-12-14T08:10+08:00",
+      "media_id": "17910391482600660"
     },
     {
       "date": "2026-12-15",
