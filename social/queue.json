@@ -436,8 +436,10 @@
         "media/fl-12-15-r1.mp4"
       ],
       "caption": "the hard part is the first 4 minutes. after that it's just a timer\n\n#studywithme #morningroutine #pomodoro #bodydoubling",
-      "posted": false,
-      "cover": "media/fl-12-15-r1-cover.jpg"
+      "posted": true,
+      "cover": "media/fl-12-15-r1-cover.jpg",
+      "posted_at": "2026-12-15T08:11+08:00",
+      "media_id": "18141225070677020"
     },
     {
       "date": "2026-12-16",
