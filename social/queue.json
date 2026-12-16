@@ -449,8 +449,10 @@
         "media/fl-12-16-c2-facetime.mp4"
       ],
       "caption": "it has a name. body doubling. send this to your facetime person\n\n#bodydoubling #studybuddy #studentlife #focus",
-      "posted": false,
-      "cover": "media/fl-12-16-c2-facetime-cover.jpg"
+      "posted": true,
+      "cover": "media/fl-12-16-c2-facetime-cover.jpg",
+      "posted_at": "2026-12-16T08:11+08:00",
+      "media_id": "17917545621480540"
     },
     {
       "date": "2026-12-17",
