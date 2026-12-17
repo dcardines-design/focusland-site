@@ -462,8 +462,10 @@
         "media/fl-12-17-r5.mp4"
       ],
       "caption": "phone face down is a personality trait this week\n\n#finalsweek #studywithme #pomodoro #studymotivation",
-      "posted": false,
-      "cover": "media/fl-12-17-r5-cover.jpg"
+      "posted": true,
+      "cover": "media/fl-12-17-r5-cover.jpg",
+      "posted_at": "2026-12-17T08:11+08:00",
+      "media_id": "18158339959535201"
     },
     {
       "date": "2026-12-18",
