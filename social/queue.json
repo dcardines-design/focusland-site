@@ -475,8 +475,10 @@
         "media/fl-12-18-c5-finals.mp4"
       ],
       "caption": "number 4 exists. it's the rainy library\n\n#finalsweek #studyaesthetic #rainyday #library",
-      "posted": false,
-      "cover": "media/fl-12-18-c5-finals-cover.jpg"
+      "posted": true,
+      "cover": "media/fl-12-18-c5-finals-cover.jpg",
+      "posted_at": "2026-12-18T08:11+08:00",
+      "media_id": "18083579189738971"
     },
     {
       "date": "2026-12-19",
