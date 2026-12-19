@@ -488,8 +488,10 @@
         "media/fl-12-19-r2.mp4"
       ],
       "caption": "you don't need a coffee shop. you need someone else working\n\n#studywithme #bodydoubling #wfh #focus",
-      "posted": false,
-      "cover": "media/fl-12-19-r2-cover.jpg"
+      "posted": true,
+      "cover": "media/fl-12-19-r2-cover.jpg",
+      "posted_at": "2026-12-19T08:11+08:00",
+      "media_id": "18097654292191717"
     },
     {
       "date": "2026-12-20",
