@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Write a To-Do List You'll Actually Finish | Focusland</title>
+<meta name="description" content="A good to-do list is short, specific and made for one day. How to write one in 6 steps, what research says about lists, and why easy ticks can fool you.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Focusland">
+<meta property="og:url" content="https://focusland.co/how-to-write-a-to-do-list/">
+<meta property="og:title" content="How to write a to-do list you'll actually finish">
+<meta property="og:description" content="Why lists don't get finished, what research says, and 6 steps to a short list that works.">
+<meta property="og:image" content="https://focusland.co/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://focusland.co/how-to-write-a-to-do-list/">
+<meta name="theme-color" content="#FFF7EA">
+<link rel="icon" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to write a to-do list you'll actually finish",
+  "description": "Why lists don't get finished, what research says, and 6 steps to a short list that works.",
+  "image": "https://focusland.co/img/og.png",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "mainEntityOfPage": "https://focusland.co/how-to-write-a-to-do-list/",
+  "author": { "@type": "Organization", "name": "Rosebud Studio", "url": "https://focusland.co/" },
+  "publisher": { "@type": "Organization", "name": "Rosebud Studio", "logo": { "@type": "ImageObject", "url": "https://focusland.co/img/icon.png" } }
+}
+</script>
+<style>
+  :root {
+    --ink:#3B2614; --cream:#FFF7EA; --white:#FFFFFF; --orange:#F4A340; --green:#9BD06E;
+    --coin:#F6C443; --sky:#BDE2F2; --soft:#E6D6C1; --muted:#5A3C22;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink); font-family:Nunito, system-ui, sans-serif; font-weight:700; line-height:1.55; }
+  h1, h2, h3 { font-family:Fredoka, system-ui, sans-serif; font-weight:700; line-height:1.1; margin:0; }
+  a { color:inherit; }
+  img { display:block; max-width:100%; }
+  .wrap { max-width:760px; margin:0 auto; }
+
+  /* Chunky button, like the app's */
+  .btn { display:inline-flex; align-items:center; gap:10px; padding:14px 24px; border:3px solid var(--ink); border-radius:18px;
+         background:var(--orange); color:var(--ink); font-family:Fredoka, sans-serif; font-weight:600; font-size:19px;
+         text-decoration:none; box-shadow:0 6px 0 var(--ink); transition:transform .08s, box-shadow .08s; }
+  .btn:hover { transform:translateY(2px); box-shadow:0 4px 0 var(--ink); }
+  .btn:active { transform:translateY(5px); box-shadow:0 1px 0 var(--ink); }
+
+  /* Header, like the app's: cream, full width, a brown line along the bottom */
+  header { background:var(--cream); border-bottom:3px solid var(--ink); padding:14px 16px; position:sticky; top:0; z-index:10; }
+  nav { max-width:1080px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; position:relative; }
+  .logo { display:flex; align-items:center; gap:10px; font-family:Fredoka, sans-serif; font-size:26px; text-decoration:none; }
+  .logo img { width:42px; height:42px; border-radius:11px; border:2.5px solid var(--ink); }
+  nav .links { display:flex; gap:20px; font-size:15px; }
+  nav .links a { text-decoration:none; }
+  nav .links a[aria-current] { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
+  .menubtn { display:none; width:46px; height:46px; border:3px solid var(--ink); border-radius:50%; background:var(--cream); color:var(--ink);
+             box-shadow:0 4px 0 var(--ink); padding:0; place-items:center; cursor:pointer; transition:transform .08s, box-shadow .08s; }
+  .menubtn:active { transform:translateY(3px); box-shadow:0 1px 0 var(--ink); }
+  .menubtn svg { width:22px; height:22px; }
+  .menu { position:absolute; top:58px; right:0; width:min(260px, calc(100vw - 32px)); display:flex; flex-direction:column; text-align:left;
+          background:var(--cream); border:3px solid var(--ink); border-radius:22px; box-shadow:0 6px 0 var(--ink); padding:8px; }
+  .menu[hidden] { display:none; }
+  .menu a { font-family:Fredoka, sans-serif; font-weight:600; font-size:20px; text-decoration:none; padding:12px 14px; border-radius:14px; }
+  .menu a + a { border-top:2px solid var(--soft); border-radius:0 0 14px 14px; }
+  .menu a:active { background:#F1E4D3; }
+  @media (max-width:820px) { nav .links { display:none; } .menubtn { display:grid; } }
+
+  main { padding:56px 16px 96px; }
+  .intro { display:flex; align-items:center; gap:22px; }
+  .intro img { width:120px; flex-shrink:0; }
+  h1 { font-size:clamp(40px, 7vw, 60px); }
+  .intro p { margin:8px 0 0; font-size:18px; color:var(--muted); }
+
+  .card { background:var(--white); border:3px solid var(--ink); border-radius:24px; box-shadow:0 6px 0 var(--ink); padding:22px; }
+  .contact { margin-top:36px; display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
+  .contact h2 { font-size:24px; }
+  .contact p { margin:4px 0 0; color:var(--muted); }
+
+  .contact { scroll-margin-top:96px; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn.white { background:var(--white); }
+  .email { color:var(--ink); word-break:break-all; }
+  .copy { font:inherit; font-size:14px; color:var(--ink); background:#F1E4D3; border:2px solid var(--ink); border-radius:999px; padding:1px 12px; margin-left:4px; cursor:pointer; }
+  h2.faqhead { font-size:30px; margin:56px 0 16px; }
+  .faq { display:flex; flex-direction:column; gap:14px; }
+  details { background:var(--white); border:3px solid var(--ink); border-radius:20px; box-shadow:0 4px 0 var(--ink); }
+  summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:14px;
+            padding:16px 18px; font-family:Fredoka, sans-serif; font-weight:600; font-size:19px; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:""; width:12px; height:12px; flex-shrink:0; border-right:3px solid var(--ink); border-bottom:3px solid var(--ink);
+                   margin-top:-6px; transform:rotate(45deg); transition:transform .15s; }
+  details[open] summary::after { margin-top:6px; transform:rotate(-135deg); }
+  details .a { border-top:2px solid var(--soft); margin:0 18px; padding:14px 0 18px; }
+  details .a p { margin:0; }
+  details .a p + p { margin-top:10px; }
+  .path { background:#F1E4D3; border-radius:8px; padding:1px 7px; white-space:nowrap; }
+
+  footer { background:var(--ink); color:var(--cream); padding:48px 16px 28px; font-size:15px; }
+  footer .wrap { max-width:1080px; }
+  .footgrid { display:grid; grid-template-columns:2fr 1fr 1fr; gap:32px; }
+  .footbrand .logo { color:var(--cream); }
+  .footbrand .logo img { border-color:var(--cream); }
+  .footbrand p { margin:10px 0 0; color:#E9DCC8; font-size:17px; }
+  .footcol { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
+  .footcol b { font-family:Fredoka, sans-serif; font-size:18px; margin-bottom:4px; }
+  .footcol a { color:#E9DCC8; text-decoration:none; }
+  .footcol a:hover { color:var(--cream); text-decoration:underline; }
+  .footbottom { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:44px; padding-top:18px; border-top:2px solid rgba(255,247,234,.18); color:#C9BBA6; font-size:14px; }
+  .verse { font-style:italic; }
+  @media (max-width:600px) { .footgrid { grid-template-columns:1fr 1fr; } .footbrand { grid-column:1 / -1; }
+    .intro { flex-direction:column; align-items:flex-start; gap:12px; } .intro img { width:110px; } .btns { width:100%; flex-direction:column; } .contact .btn { width:100%; justify-content:center; } }
+
+  .article { padding:48px 16px 96px; max-width:700px; }
+  .eyebrow { font-size:14px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:0 0 8px; }
+  .article h1 { font-size:clamp(34px, 6vw, 50px); }
+  .article .lede { font-size:20px; margin:18px 0 0; }
+  .article h2 { font-size:clamp(26px, 4vw, 32px); margin:48px 0 12px; }
+  .article h3 { font-size:21px; margin:26px 0 6px; }
+  .article p, .article li { font-size:18px; }
+  .article p { margin:0 0 14px; }
+  .article ul, .article ol { padding-left:22px; margin:0 0 14px; }
+  .article li { margin-bottom:10px; }
+  .article figure { margin:32px auto; max-width:440px; }
+  .card.cta { text-align:center; margin:40px 0 0; }
+  .card.cta h2 { margin:0 0 6px; }
+  .card.cta p { color:var(--muted); }
+  .byline { font-size:15px; color:var(--muted); margin:12px 0 0 !important; }
+  .article sup { font-size:.7em; line-height:0; }
+  .article sup a { text-decoration:none; color:var(--muted); padding:0 1px; }
+  .article p a, .sources a { text-decoration-thickness:2px; text-underline-offset:3px; }
+  .sources li { font-size:15px !important; color:var(--muted); word-break:break-word; scroll-margin-top:96px; }
+</style>
+<script src="/analytics.js"></script>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="logo" href="/"><img src="/img/icon.png" alt="">Focusland</a>
+    <div class="links"><a href="/#how">How it works</a><a href="/#rooms">Rooms</a><a href="/#plus">Focusland+</a><a href="/articles/">Articles</a><a href="/support.html">Support</a></div>
+    <button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="menu" id="menu" hidden><a href="/#how">How it works</a><a href="/#rooms">Rooms</a><a href="/#plus">Focusland+</a><a href="/articles/">Articles</a><a href="/support.html">Support</a></div>
+  </nav>
+</header>
+
+<main class="article wrap">
+  <p class="eyebrow"><a href="/articles/">Articles</a></p>
+  <h1>How to write a to-do list you'll actually finish</h1>
+  <p class="byline">By Rosebud Studio, the makers of Focusland. Updated December 20, 2026.</p>
+  <p class="lede">A to-do list you can finish is short, specific and written for one day. Keep a long list somewhere else for everything you don't want to forget, then pick about three things from it each day. Write each one as an action you could start right now. The rest of this page is why that helps, and how to do it in about five minutes.</p>
+
+  <figure><img class="loop" data-base="/img/ArtTodoList" src="/img/ArtTodoList0.webp" alt="A happy orange cat holding a big pencil next to a paper checklist with the first of three boxes ticked" style="max-width:320px;margin:0 auto"></figure>
+
+  <h2>Why to-do lists don't get finished</h2>
+  <p>Usually the list is doing two jobs at once. It's a place to store everything you might ever need to do, and it's also the plan for today. Those want to be different sizes. When "buy a birthday card" sits beside "write dissertation," the list can only grow, and every evening it tells you that you failed.</p>
+  <p>The other common problem is vague items. "Biology" isn't a task. You have to stop and work out what it means each time you look at it, so your eye slides down to something easier.</p>
+
+  <h2>What writing things down does for you</h2>
+  <p>Unfinished goals can pull at your attention while you're trying to do something else. In a set of experiments, E. J. Masicampo and Roy Baumeister found that unfinished goals caused stray thoughts during reading and worse scores on a word puzzle. When people made a specific plan for the goal, those effects went away, even though the goal still wasn't done.<sup><a href="#s1">1</a></sup></p>
+  <p>Notice that the plan had to be specific. A list of one-word worries may not give you the same relief. If you're curious about that tug, we wrote about it in <a href="/zeigarnik-effect/">the Zeigarnik effect</a>.</p>
+  <p>Ticking things off may help too. A review of 138 studies, with almost 20,000 people, found that getting people to check their progress made them more likely to reach their goals. The effect was bigger when progress was physically recorded.<sup><a href="#s2">2</a></sup> The review looked at goals in general, not to-do lists in particular, but a ticked box is about the simplest progress record there is.</p>
+
+  <h2>How to write your list in 6 steps</h2>
+
+  <h3>1. Keep two lists</h3>
+  <p>One is the big list. Everything goes there, in any order, and it's allowed to be long. The other is today's list, and it starts empty every day. You move things across on purpose.</p>
+
+  <h3>2. Pick about three things for today</h3>
+  <p>Three is a rule of thumb, not a number from a study. It's small enough that you have to choose, and it leaves space for the things that turn up uninvited. If you finish early, go back to the big list and take one more. If you can't decide what makes the cut, <a href="/eisenhower-matrix/">the Eisenhower matrix</a> is a quick way to sort it.</p>
+
+  <h3>3. Start each one with a verb</h3>
+  <p>Write what your hands will be doing. Compare these:</p>
+  <ul>
+    <li>"Biology" becomes "Answer the 10 review questions for chapter 4."</li>
+    <li>"Essay" becomes "Write a messy first paragraph."</li>
+    <li>"Mom" becomes "Call Mom about Saturday."</li>
+  </ul>
+  <p>You should be able to tell when it's done. If you can't, it's probably a project, and it needs a smaller first step.</p>
+
+  <h3>4. Break up the big ones</h3>
+  <p>We tend to guess too low when we estimate how long things take. Justin Kruger and Matt Evans found that listing the parts of a task makes those guesses more realistic.<sup><a href="#s3">3</a></sup> Later results have been mixed, so it's not a cure, and we go through that in our piece on <a href="/planning-fallacy/">the planning fallacy</a>. Still, "find three sources" fits on today's list in a way that "write research paper" never will.</p>
+
+  <h3>5. Add a when and where to the one that matters</h3>
+  <p>For the task you most want to dodge, write the moment you'll start: "After lunch, at the kitchen table, I'll open the essay." A review of 94 studies found that plans in this if-then shape gave a medium-to-large boost to reaching goals.<sup><a href="#s4">4</a></sup> You don't need one for every item. If you'd like your whole day laid out this way, try <a href="/time-blocking/">time blocking</a>.</p>
+
+  <h3>6. Clear it at the end of the day</h3>
+  <p>Tick what's done. For each leftover, choose: move it to tomorrow, send it back to the big list, or cross it out because you were never going to do it. If something has been carried over four days running, it's either too big or not that important to you. Both are useful to know.</p>
+
+  <h2>Watch out for the easy ticks</h2>
+  <p>Small tasks feel great to finish, and that's the trap. A study led by Diwas KC looked at six years of records from a hospital emergency department and found that as doctors got busier, they leaned toward easier cases. It looked productive at first. Once the researchers accounted for how hard the cases were, the habit went with getting less done, and with less learning over time.<sup><a href="#s5">5</a></sup></p>
+  <p>An emergency room isn't your desk, so don't read too much into it. But most of us know the morning where nine tiny things got ticked and the real one didn't. Try putting the hard task first on the list and giving it your first session. Save the small stuff for a batch later on.</p>
+
+  <h2>Should you write tomorrow's list at night?</h2>
+  <p>It's worth trying. In a sleep lab study, 57 healthy young adults spent five minutes writing before bed. Half wrote down what they needed to do over the next few days, and half wrote about what they'd already finished. The to-do list group fell asleep faster, and those with more specific lists tended to drop off sooner.<sup><a href="#s6">6</a></sup></p>
+  <p>It was one small study of one night, and nobody was compared with people who wrote nothing at all. So it can't promise you better sleep. It does suggest that writing tomorrow down won't necessarily wind you up. If you often struggle to sleep, or worry about tasks most nights, that's a good thing to bring to a doctor.</p>
+
+  <h2>A list you can copy</h2>
+  <p>Here's what a normal study day could look like:</p>
+  <ul>
+    <li>After breakfast, at the library: outline the history essay, 5 bullet points.</li>
+    <li>Do 10 practice problems from chapter 6.</li>
+    <li>Email Sam about the slides.</li>
+  </ul>
+  <p>That's it. One hard thing with a time and place, one medium thing, one quick thing. It looks too short when you write it, and about right by four in the afternoon.</p>
+
+  <h2>How Focusland helps</h2>
+  <p>Focusland keeps a plain task checklist right under your timer. You pick a cozy room, sit at a little table next to other studying cats, and type what you're working on in the task box. Then you run a 25 minute, 50 minute or no-timer session, with a 5 minute short break or a 15 minute long break in between. Ticking a task off makes your cat do a little hop.</p>
+  <p>Finished sessions earn coins that unlock new rooms, and keep your daily streak going. Coins come from the time you focus, not from how many boxes you tick, so there's no reason to pad the list. If you have to leave early, Hold to Give Up keeps your streak safe.</p>
+  <figure><img class="loop" data-base="/img/Quad" src="/img/Quad0.webp" alt="Four cats studying together at one big table"></figure>
+
+  <div class="card cta">
+    <h2>Pull up a chair.</h2>
+    <p>Focusland is free on the App Store for iPhone.</p>
+    <a class="btn" href="https://apps.apple.com/app/id6826302927">Get it on the App Store</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>How many things should be on a to-do list?</h3>
+  <p>For one day, about three real tasks is a good start. There's no research-backed magic number. If you finish everything most days, add one. If you rarely do, take one away.</p>
+  <h3>Is paper better than an app?</h3>
+  <p>Use whichever one you'll look at again. Paper is quick and has no notifications. An app is easier to carry and to edit. What matters more is that the list is short and the items are specific.</p>
+  <h3>Why does my to-do list stress me out?</h3>
+  <p>Often because it holds everything at once. Move all but today's few items to a separate list, and turn vague items into a clear next step. If the stress stays with you most days, it's worth talking to a doctor or counselor.</p>
+  <h3>What should I do with tasks I never get to?</h3>
+  <p>Shrink them, schedule them or delete them. A task you've skipped for weeks needs a smaller first step, a set time, or permission to go.</p>
+
+  <h2 id="sources">Sources</h2>
+  <ol class="sources">
+    <li id="s1">Masicampo, E. J., &amp; Baumeister, R. F. (2011). Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals. <i>Journal of Personality and Social Psychology</i>, 101(4), 667–683. <a href="https://doi.org/10.1037/a0024192">doi.org/10.1037/a0024192</a></li>
+    <li id="s2">Harkin, B., Webb, T. L., Chang, B. P. I., Prestwich, A., Conner, M., Kellar, I., Benn, Y., &amp; Sheeran, P. (2016). Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence. <i>Psychological Bulletin</i>, 142(2), 198–229. <a href="https://doi.org/10.1037/bul0000025">doi.org/10.1037/bul0000025</a></li>
+    <li id="s3">Kruger, J., &amp; Evans, M. (2004). If you don't want to be late, enumerate: Unpacking reduces the planning fallacy. <i>Journal of Experimental Social Psychology</i>, 40(5), 586–598. <a href="https://doi.org/10.1016/j.jesp.2003.11.001">doi.org/10.1016/j.jesp.2003.11.001</a></li>
+    <li id="s4">Gollwitzer, P. M., &amp; Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. <i>Advances in Experimental Social Psychology</i>, 38, 69–119. <a href="https://doi.org/10.1016/S0065-2601(06)38002-1">doi.org/10.1016/S0065-2601(06)38002-1</a></li>
+    <li id="s5">KC, D. S., Staats, B. R., Kouchaki, M., &amp; Gino, F. (2020). Task selection and workload: A focus on completing easy tasks hurts performance. <i>Management Science</i>, 66(10), 4397–4416. <a href="https://doi.org/10.1287/mnsc.2019.3419">doi.org/10.1287/mnsc.2019.3419</a></li>
+    <li id="s6">Scullin, M. K., Krueger, M. L., Ballard, H. K., Pruett, N., &amp; Bliwise, D. L. (2018). The effects of bedtime writing on difficulty falling asleep: A polysomnographic study comparing to-do lists and completed activity lists. <i>Journal of Experimental Psychology: General</i>, 147(1), 139–146. <a href="https://doi.org/10.1037/xge0000374">doi.org/10.1037/xge0000374</a></li>
+  </ol>
+</main>
+
+<footer>
+  <div class="wrap footgrid">
+    <div class="footbrand">
+      <a class="logo" href="/"><img src="/img/icon.png" alt="">Focusland</a>
+      <p>Never focus alone.</p>
+    </div>
+    <nav class="footcol" aria-label="Product">
+      <b>Focusland</b>
+      <a href="/#how">How it works</a>
+      <a href="/#rooms">Rooms</a>
+      <a href="/#plus">Focusland+</a>
+      <a href="/articles/">Articles</a>
+    </nav>
+    <nav class="footcol" aria-label="Help">
+      <b>Help</b>
+      <a href="/support.html">Support</a>
+      <a href="/support.html#contact">Contact</a>
+      <a href="https://dcardines-design.github.io/focusland-legal/">Privacy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
+      <a href="https://www.instagram.com/focusland.app/" rel="me">Instagram</a>
+    </nav>
+  </div>
+  <div class="wrap footbottom">
+    <span>© 2026 Focusland. Made with love by Rosebud Studio.</span>
+    <span class="verse">Matthew 6:34. Live it one day at a time, and trust God for tomorrow.</span>
+  </div>
+</footer>
+
+<script>
+  // Phone menu: the round button opens the links card; tapping a link or anywhere else closes it.
+  (function () {
+    var btn = document.querySelector('.menubtn'), menu = document.getElementById('menu');
+    function set(open) { menu.hidden = !open; btn.setAttribute('aria-expanded', open); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(menu.hidden); });
+    menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') set(false); });
+    document.addEventListener('click', function (e) { if (!menu.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  })();
+
+  // Plays each picture's 4 hand-drawn frames at 4 frames a second, like the app.
+  (function () {
+    var count = 0;
+    setInterval(function () {
+      document.querySelectorAll('img.loop').forEach(function (img) {
+        if (img._frame === undefined) {
+          img._frame = count++ % 4;
+          for (var k = 0; k < 4; k++) { new Image().src = img.dataset.base + k + '.webp'; }
+        }
+        img._frame = (img._frame + 1) % 4;
+        img.src = img.dataset.base + img._frame + '.webp';
+      });
+    }, 250);
+  })();
+</script>
+</body>
+</html>
