@@ -501,8 +501,10 @@
         "media/fl-12-20-c3-instead.mp4"
       ],
       "caption": "the stapler video was 40 minutes and i watched all of it\n\n#procrastination #essay #studentlife",
-      "posted": false,
-      "cover": "media/fl-12-20-c3-instead-cover.jpg"
+      "posted": true,
+      "cover": "media/fl-12-20-c3-instead-cover.jpg",
+      "posted_at": "2026-12-20T08:11+08:00",
+      "media_id": "18238449844322315"
     },
     {
       "date": "2026-12-21",
