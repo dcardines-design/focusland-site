@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eat the Frog: Should You Do Your Hardest Task First? | Focusland</title>
+<meta name="description" content="Eat the frog means doing your hardest task first. Here's what research says about it, when starting small is better, and 5 simple steps to try it today.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Focusland">
+<meta property="og:url" content="https://focusland.co/eat-the-frog/">
+<meta property="og:title" content="Eat the frog: should you do your hardest task first?">
+<meta property="og:description" content="What research says about doing the hardest task first, when to start small instead, and 5 steps to try it.">
+<meta property="og:image" content="https://focusland.co/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://focusland.co/eat-the-frog/">
+<meta name="theme-color" content="#FFF7EA">
+<link rel="icon" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Eat the frog: should you do your hardest task first?",
+  "description": "What eating the frog means, what research says about doing the hardest task first, and how to try it in 5 steps.",
+  "image": "https://focusland.co/img/og.png",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "mainEntityOfPage": "https://focusland.co/eat-the-frog/",
+  "author": { "@type": "Organization", "name": "Rosebud Studio", "url": "https://focusland.co/" },
+  "publisher": { "@type": "Organization", "name": "Rosebud Studio", "logo": { "@type": "ImageObject", "url": "https://focusland.co/img/icon.png" } }
+}
+</script>
+<style>
+  :root {
+    --ink:#3B2614; --cream:#FFF7EA; --white:#FFFFFF; --orange:#F4A340; --green:#9BD06E;
+    --coin:#F6C443; --sky:#BDE2F2; --soft:#E6D6C1; --muted:#5A3C22;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink); font-family:Nunito, system-ui, sans-serif; font-weight:700; line-height:1.55; }
+  h1, h2, h3 { font-family:Fredoka, system-ui, sans-serif; font-weight:700; line-height:1.1; margin:0; }
+  a { color:inherit; }
+  img { display:block; max-width:100%; }
+  .wrap { max-width:760px; margin:0 auto; }
+
+  /* Chunky button, like the app's */
+  .btn { display:inline-flex; align-items:center; gap:10px; padding:14px 24px; border:3px solid var(--ink); border-radius:18px;
+         background:var(--orange); color:var(--ink); font-family:Fredoka, sans-serif; font-weight:600; font-size:19px;
+         text-decoration:none; box-shadow:0 6px 0 var(--ink); transition:transform .08s, box-shadow .08s; }
+  .btn:hover { transform:translateY(2px); box-shadow:0 4px 0 var(--ink); }
+  .btn:active { transform:translateY(5px); box-shadow:0 1px 0 var(--ink); }
+
+  /* Header, like the app's: cream, full width, a brown line along the bottom */
+  header { background:var(--cream); border-bottom:3px solid var(--ink); padding:14px 16px; position:sticky; top:0; z-index:10; }
+  nav { max-width:1080px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; position:relative; }
+  .logo { display:flex; align-items:center; gap:10px; font-family:Fredoka, sans-serif; font-size:26px; text-decoration:none; }
+  .logo img { width:42px; height:42px; border-radius:11px; border:2.5px solid var(--ink); }
+  nav .links { display:flex; gap:20px; font-size:15px; }
+  nav .links a { text-decoration:none; }
+  nav .links a[aria-current] { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
+  .menubtn { display:none; width:46px; height:46px; border:3px solid var(--ink); border-radius:50%; background:var(--cream); color:var(--ink);
+             box-shadow:0 4px 0 var(--ink); padding:0; place-items:center; cursor:pointer; transition:transform .08s, box-shadow .08s; }
+  .menubtn:active { transform:translateY(3px); box-shadow:0 1px 0 var(--ink); }
+  .menubtn svg { width:22px; height:22px; }
+  .menu { position:absolute; top:58px; right:0; width:min(260px, calc(100vw - 32px)); display:flex; flex-direction:column; text-align:left;
+          background:var(--cream); border:3px solid var(--ink); border-radius:22px; box-shadow:0 6px 0 var(--ink); padding:8px; }
+  .menu[hidden] { display:none; }
+  .menu a { font-family:Fredoka, sans-serif; font-weight:600; font-size:20px; text-decoration:none; padding:12px 14px; border-radius:14px; }
+  .menu a + a { border-top:2px solid var(--soft); border-radius:0 0 14px 14px; }
+  .menu a:active { background:#F1E4D3; }
+  @media (max-width:820px) { nav .links { display:none; } .menubtn { display:grid; } }
+
+  main { padding:56px 16px 96px; }
+  .intro { display:flex; align-items:center; gap:22px; }
+  .intro img { width:120px; flex-shrink:0; }
+  h1 { font-size:clamp(40px, 7vw, 60px); }
+  .intro p { margin:8px 0 0; font-size:18px; color:var(--muted); }
+
+  .card { background:var(--white); border:3px solid var(--ink); border-radius:24px; box-shadow:0 6px 0 var(--ink); padding:22px; }
+  .contact { margin-top:36px; display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
+  .contact h2 { font-size:24px; }
+  .contact p { margin:4px 0 0; color:var(--muted); }
+
+  .contact { scroll-margin-top:96px; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn.white { background:var(--white); }
+  .email { color:var(--ink); word-break:break-all; }
+  .copy { font:inherit; font-size:14px; color:var(--ink); background:#F1E4D3; border:2px solid var(--ink); border-radius:999px; padding:1px 12px; margin-left:4px; cursor:pointer; }
+  h2.faqhead { font-size:30px; margin:56px 0 16px; }
+  .faq { display:flex; flex-direction:column; gap:14px; }
+  details { background:var(--white); border:3px solid var(--ink); border-radius:20px; box-shadow:0 4px 0 var(--ink); }
+  summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:14px;
+            padding:16px 18px; font-family:Fredoka, sans-serif; font-weight:600; font-size:19px; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:""; width:12px; height:12px; flex-shrink:0; border-right:3px solid var(--ink); border-bottom:3px solid var(--ink);
+                   margin-top:-6px; transform:rotate(45deg); transition:transform .15s; }
+  details[open] summary::after { margin-top:6px; transform:rotate(-135deg); }
+  details .a { border-top:2px solid var(--soft); margin:0 18px; padding:14px 0 18px; }
+  details .a p { margin:0; }
+  details .a p + p { margin-top:10px; }
+  .path { background:#F1E4D3; border-radius:8px; padding:1px 7px; white-space:nowrap; }
+
+  footer { background:var(--ink); color:var(--cream); padding:48px 16px 28px; font-size:15px; }
+  footer .wrap { max-width:1080px; }
+  .footgrid { display:grid; grid-template-columns:2fr 1fr 1fr; gap:32px; }
+  .footbrand .logo { color:var(--cream); }
+  .footbrand .logo img { border-color:var(--cream); }
+  .footbrand p { margin:10px 0 0; color:#E9DCC8; font-size:17px; }
+  .footcol { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
+  .footcol b { font-family:Fredoka, sans-serif; font-size:18px; margin-bottom:4px; }
+  .footcol a { color:#E9DCC8; text-decoration:none; }
+  .footcol a:hover { color:var(--cream); text-decoration:underline; }
+  .footbottom { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:44px; padding-top:18px; border-top:2px solid rgba(255,247,234,.18); color:#C9BBA6; font-size:14px; }
+  .verse { font-style:italic; }
+  @media (max-width:600px) { .footgrid { grid-template-columns:1fr 1fr; } .footbrand { grid-column:1 / -1; }
+    .intro { flex-direction:column; align-items:flex-start; gap:12px; } .intro img { width:110px; } .btns { width:100%; flex-direction:column; } .contact .btn { width:100%; justify-content:center; } }
+
+  .article { padding:48px 16px 96px; max-width:700px; }
+  .eyebrow { font-size:14px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:0 0 8px; }
+  .article h1 { font-size:clamp(34px, 6vw, 50px); }
+  .article .lede { font-size:20px; margin:18px 0 0; }
+  .article h2 { font-size:clamp(26px, 4vw, 32px); margin:48px 0 12px; }
+  .article h3 { font-size:21px; margin:26px 0 6px; }
+  .article p, .article li { font-size:18px; }
+  .article p { margin:0 0 14px; }
+  .article ul, .article ol { padding-left:22px; margin:0 0 14px; }
+  .article li { margin-bottom:10px; }
+  .article figure { margin:32px auto; max-width:440px; }
+  .card.cta { text-align:center; margin:40px 0 0; }
+  .card.cta h2 { margin:0 0 6px; }
+  .card.cta p { color:var(--muted); }
+  .byline { font-size:15px; color:var(--muted); margin:12px 0 0 !important; }
+  .article sup { font-size:.7em; line-height:0; }
+  .article sup a { text-decoration:none; color:var(--muted); padding:0 1px; }
+  .article p a, .sources a { text-decoration-thickness:2px; text-underline-offset:3px; }
+  .sources li { font-size:15px !important; color:var(--muted); word-break:break-word; scroll-margin-top:96px; }
+</style>
+<script src="/analytics.js"></script>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="logo" href="/"><img src="/img/icon.png" alt="">Focusland</a>
+    <div class="links"><a href="/#how">How it works</a><a href="/#rooms">Rooms</a><a href="/#plus">Focusland+</a><a href="/articles/">Articles</a><a href="/support.html">Support</a></div>
+    <button class="menubtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="menu" id="menu" hidden><a href="/#how">How it works</a><a href="/#rooms">Rooms</a><a href="/#plus">Focusland+</a><a href="/articles/">Articles</a><a href="/support.html">Support</a></div>
+  </nav>
+</header>
+
+<main class="article wrap">
+  <p class="eyebrow"><a href="/articles/">Articles</a></p>
+  <h1>Eat the frog: should you do your hardest task first?</h1>
+  <p class="byline">By Rosebud Studio, the makers of Focusland. Updated December 21, 2026.</p>
+  <p class="lede">"Eat the frog" means doing your hardest or most dreaded task first, before the easy ones. It's decent advice. In experiments, people who went from hard to easy often felt more capable at the end than people who went from easy to hard, though they didn't score any better. It also has limits, and there are days when a small easy win is the better way in.</p>
+
+  <figure><img class="loop" data-base="/img/ArtEatFrog" src="/img/ArtEatFrog0.webp" alt="An orange cat writing in a notebook at a low table, smiling at a green frog sitting on a stack of books" style="max-width:320px;margin:0 auto"></figure>
+
+  <h2>What "eat the frog" means</h2>
+  <p>Your frog is the task you keep walking around. It might be the essay you haven't opened, the chapter that makes no sense yet, or an email you've been rewriting in your head since Tuesday. You do that one first, and everything after it feels lighter.</p>
+  <p>The phrase got popular through Brian Tracy's book <i>Eat That Frog!</i> and is usually credited to Mark Twain. There's no good evidence Twain ever said it. Quote Investigator traced the idea to the French writer Nicolas Chamfort, whose version from the 1790s was about swallowing a toad every morning so that nothing else that day could disgust you more.<sup><a href="#s1">1</a></sup> So we've been complaining about our to-do lists for a while.</p>
+
+  <h2>Does doing the hardest task first work?</h2>
+  <p>Rachel Habbert and Juliana Schroeder tested this idea in a set of experiments with about 2,000 people in total. First they asked people which order they'd prefer. Most wanted to start easy and build up, because they thought it would make them feel more confident.<sup><a href="#s2">2</a></sup></p>
+  <p>Then other people did the tasks. In one experiment they solved three rounds of word puzzles. Those who started with the hard round and finished with the easy one rated their skill and confidence at about 6.1 out of 10. Those who went the other way ended at about 4.6. Both groups got roughly the same number right.<sup><a href="#s2">2</a></sup></p>
+  <p>That makes sense when you picture the last half hour. If you save the hard thing for the end, you stop on a struggle. If you start with it, the work keeps getting easier.</p>
+
+  <h3>Where the evidence runs out</h3>
+  <p>The gain was in how people felt, not in how well they did. And when the researchers tried it with job application tasks, the order made no difference to confidence at all. They suggested that quick feedback might matter: with a puzzle you know right away whether you got it, and with a cover letter you don't.<sup><a href="#s2">2</a></sup></p>
+  <p>These were also short tasks done in one sitting. Nobody followed students through a semester of frogs. So treat this as a good thing to try, and see whether your own days feel better.</p>
+
+  <h2>The trouble with always starting easy</h2>
+  <p>Easy tasks have a way of eating the morning. Researchers who studied six years of records from a hospital emergency department found that busier doctors leaned toward easier cases. It looked faster at first. After adjusting for how complex the cases were, the habit was linked to getting less done, and to less learning.<sup><a href="#s3">3</a></sup></p>
+  <p>A hospital is a long way from your desk, but the pattern may sound familiar. You tidy your notes, answer two messages and rename a folder. It's 11 o'clock and the essay is still closed. If your list tends to go that way, our guide to <a href="/how-to-write-a-to-do-list/">writing a to-do list you'll finish</a> can help you keep the small stuff in its place.</p>
+
+  <h2>When starting small is better</h2>
+  <p>Small wins have some evidence behind them too. David Gal and Blakeley McShane looked at people working their way out of debt. The share of accounts a person had closed predicted whether they'd clear their debt, and the size of those accounts didn't add much. The authors think finishing separate pieces may keep people going.<sup><a href="#s4">4</a></sup> The study shows a link, so we can't be sure the small wins were the cause.</p>
+  <p>We'd start small when:</p>
+  <ul>
+    <li>You feel frozen. One five minute task can get you into the chair.</li>
+    <li>The hard task builds on something you haven't learned yet. Do the simple practice problems first.</li>
+    <li>Something quick really is due in the next hour.</li>
+  </ul>
+  <p>The catch is that a warm-up has to end. Pick one easy task, do it, then go to the frog.</p>
+
+  <h2>Does it have to be in the morning?</h2>
+  <p>No. "First" can mean first in your study session, whenever that is. A 2025 review of 65 studies looked at whether people think better at the time of day that suits their body clock. For adults aged 18 to 45, just under half of the studies found some benefit, mostly in attention, inhibition and memory.<sup><a href="#s5">5</a></sup> So the effect is patchy, but if you know you're foggy at 8 a.m., you don't need to face your worst task then. We wrote more about this in <a href="/best-time-to-study/">studying in the morning or at night</a>.</p>
+
+  <h2>How to eat the frog in 5 steps</h2>
+
+  <h3>1. Pick one frog</h3>
+  <p>Look at your list and ask which task you'd be most relieved to have finished by tonight. That's usually it. Hard and important is a frog. Hard and pointless can be dropped.</p>
+
+  <h3>2. Choose it the night before</h3>
+  <p>Deciding in the morning gives you a chance to talk yourself out of it. Write it down before you close your books, and leave what you need on the desk.</p>
+
+  <h3>3. Cut it down to one sitting</h3>
+  <p>"Finish the dissertation" is a pond. "Write the first 200 words of the methods section" is a frog. You want something you can clearly finish, or at least clearly start, in 25 to 50 minutes.</p>
+
+  <h3>4. Give it your first timer</h3>
+  <p>Set 25 minutes before you check messages. You only have to stay with the task until it rings. If you're still stuck after that, write down exactly where, take a short break, and go again or ask someone for help.</p>
+
+  <h3>5. Line up something easier for after</h3>
+  <p>In the experiments, people felt best when the work got easier as they went. So plan it that way. Put a medium task second and the little jobs last, and let the day end on something you can do half asleep.</p>
+
+  <h2>If you keep avoiding the frog</h2>
+  <p>Try a smaller bite. Open the file and write one bad sentence. Work next to someone else, too, since a dreaded task is less lonely with company. If it's the same task every week, the feelings around it may be the real block, and <a href="/how-to-stop-procrastinating/">these tricks for procrastination</a> are a kinder place to start than more pressure.</p>
+  <p>And if a fixed "hardest first" rule makes it harder for you to start, whether you have ADHD or just had a bad week, throw the rule out. If putting things off is causing real trouble at school, work or home, it's worth talking to a doctor or counselor. A task trick isn't a treatment.</p>
+
+  <h2>How Focusland helps</h2>
+  <p>Focusland is good for that first round. You pick a cozy room, sit at a little table next to others, and type your frog into the task box. Then you run a 25 minute, 50 minute or no-timer session. When it ends you can take a 5 minute short break or a 15 minute long one.</p>
+  <p>Each session earns coins toward new rooms, and one finished session a day keeps your streak. If the frog wins today, Hold to Give Up lets you leave and your streak stays safe. The app won't choose the hard task for you, though. That part is still yours.</p>
+  <figure><img class="loop" data-base="/img/HowDuo" src="/img/HowDuo0.webp" alt="Two cats studying side by side at a low table"></figure>
+
+  <div class="card cta">
+    <h2>Pull up a chair.</h2>
+    <p>Focusland is free on the App Store for iPhone.</p>
+    <a class="btn" href="https://apps.apple.com/app/id6826302927">Get it on the App Store</a>
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>Did Mark Twain say "eat the frog"?</h3>
+  <p>Probably not. Quote Investigator found no solid evidence for it, and the earliest link to Twain it found is from 1988, long after he died. The idea goes back to Nicolas Chamfort in the 1790s.</p>
+  <h3>Should I study my hardest subject first?</h3>
+  <p>It's a good default if you know enough to get going. If the topic is brand new, start with the basics and work up. Either way, put it in a part of the day when you're usually awake.</p>
+  <h3>What if I have two frogs?</h3>
+  <p>Take the one with the bigger consequences, or the nearer deadline if they're equal. Leave the other for tomorrow if you can. Two dreaded tasks in one morning is a lot.</p>
+  <h3>Should I do the hardest exam questions first?</h3>
+  <p>The studies here don't answer that. In an exam you have a time limit, and a hard question can swallow easy marks. Many people prefer to collect the marks they're sure of first, so try both ways on a practice paper.</p>
+
+  <h2 id="sources">Sources</h2>
+  <ol class="sources">
+    <li id="s1">Quote Investigator. (2013, updated 2025). Quote origin: Eat a live frog every morning, and nothing worse will happen to you the rest of the day. <a href="https://quoteinvestigator.com/2013/04/03/eat-frog/">quoteinvestigator.com/2013/04/03/eat-frog</a></li>
+    <li id="s2">Habbert, R., &amp; Schroeder, J. (2020). To build efficacy, eat the frog first: People misunderstand how the difficulty-ordering of tasks influences efficacy. <i>Journal of Experimental Social Psychology</i>, 91, 104032. <a href="https://doi.org/10.1016/j.jesp.2020.104032">doi.org/10.1016/j.jesp.2020.104032</a></li>
+    <li id="s3">KC, D. S., Staats, B. R., Kouchaki, M., &amp; Gino, F. (2020). Task selection and workload: A focus on completing easy tasks hurts performance. <i>Management Science</i>, 66(10), 4397–4416. <a href="https://doi.org/10.1287/mnsc.2019.3419">doi.org/10.1287/mnsc.2019.3419</a></li>
+    <li id="s4">Gal, D., &amp; McShane, B. B. (2012). Can small victories help win the war? Evidence from consumer debt management. <i>Journal of Marketing Research</i>, 49(4), 487–501. <a href="https://doi.org/10.1509/jmr.11.0272">doi.org/10.1509/jmr.11.0272</a></li>
+    <li id="s5">Chauhan, S., Vanova, M., Tailor, U., Asad, M., Faßbender, K., Norbury, R., Ettinger, U., &amp; Kumari, V. (2025). Chronotype and synchrony effects in human cognitive performance: A systematic review. <i>Chronobiology International</i>, 42(4), 463–499. <a href="https://doi.org/10.1080/07420528.2025.2490495">doi.org/10.1080/07420528.2025.2490495</a></li>
+  </ol>
+</main>
+
+<footer>
+  <div class="wrap footgrid">
+    <div class="footbrand">
+      <a class="logo" href="/"><img src="/img/icon.png" alt="">Focusland</a>
+      <p>Never focus alone.</p>
+    </div>
+    <nav class="footcol" aria-label="Product">
+      <b>Focusland</b>
+      <a href="/#how">How it works</a>
+      <a href="/#rooms">Rooms</a>
+      <a href="/#plus">Focusland+</a>
+      <a href="/articles/">Articles</a>
+    </nav>
+    <nav class="footcol" aria-label="Help">
+      <b>Help</b>
+      <a href="/support.html">Support</a>
+      <a href="/support.html#contact">Contact</a>
+      <a href="https://dcardines-design.github.io/focusland-legal/">Privacy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
+      <a href="https://www.instagram.com/focusland.app/" rel="me">Instagram</a>
+    </nav>
+  </div>
+  <div class="wrap footbottom">
+    <span>© 2026 Focusland. Made with love by Rosebud Studio.</span>
+    <span class="verse">Matthew 6:34. Live it one day at a time, and trust God for tomorrow.</span>
+  </div>
+</footer>
+
+<script>
+  // Phone menu: the round button opens the links card; tapping a link or anywhere else closes it.
+  (function () {
+    var btn = document.querySelector('.menubtn'), menu = document.getElementById('menu');
+    function set(open) { menu.hidden = !open; btn.setAttribute('aria-expanded', open); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(menu.hidden); });
+    menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') set(false); });
+    document.addEventListener('click', function (e) { if (!menu.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  })();
+
+  // Plays each picture's 4 hand-drawn frames at 4 frames a second, like the app.
+  (function () {
+    var count = 0;
+    setInterval(function () {
+      document.querySelectorAll('img.loop').forEach(function (img) {
+        if (img._frame === undefined) {
+          img._frame = count++ % 4;
+          for (var k = 0; k < 4; k++) { new Image().src = img.dataset.base + k + '.webp'; }
+        }
+        img._frame = (img._frame + 1) % 4;
+        img.src = img.dataset.base + img._frame + '.webp';
+      });
+    }, 250);
+  })();
+</script>
+</body>
+</html>
