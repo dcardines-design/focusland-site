@@ -514,8 +514,10 @@
         "media/fl-12-21-r4.mp4"
       ],
       "caption": "coastal grounds. about 12 sessions in\n\n#studywithme #beachvibes #pomodoro #focustimer",
-      "posted": false,
-      "cover": "media/fl-12-21-r4-cover.jpg"
+      "posted": true,
+      "cover": "media/fl-12-21-r4-cover.jpg",
+      "posted_at": "2026-12-21T08:11+08:00",
+      "media_id": "18138404326707783"
     },
     {
       "date": "2026-12-22",
