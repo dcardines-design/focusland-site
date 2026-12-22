@@ -527,8 +527,10 @@
         "media/fl-12-22-c4-liked.mp4"
       ],
       "caption": "the notification gave it away 💀\n\n#studentlife #procrastination #lockin",
-      "posted": false,
-      "cover": "media/fl-12-22-c4-liked-cover.jpg"
+      "posted": true,
+      "cover": "media/fl-12-22-c4-liked-cover.jpg",
+      "posted_at": "2026-12-22T08:10+08:00",
+      "media_id": "18123935620992650"
     },
     {
       "date": "2026-12-23",
