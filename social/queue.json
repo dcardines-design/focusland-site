@@ -540,8 +540,10 @@
         "media/fl-12-23-r3.mp4"
       ],
       "caption": "the rain doesn't stop and neither does the timer\n\n#rainyday #studywithme #darkacademia #library",
-      "posted": false,
-      "cover": "media/fl-12-23-r3-cover.jpg"
+      "posted": true,
+      "cover": "media/fl-12-23-r3-cover.jpg",
+      "posted_at": "2026-12-23T08:11+08:00",
+      "media_id": "18100079987173985"
     },
     {
       "date": "2026-12-24",
