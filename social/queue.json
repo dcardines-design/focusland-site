@@ -553,8 +553,10 @@
         "media/fl-12-24-c6-group-chat.mp4"
       ],
       "caption": "every group chat has one. it might be you\n\n#groupproject #studygroup #studentlife",
-      "posted": false,
-      "cover": "media/fl-12-24-c6-group-chat-cover.jpg"
+      "posted": true,
+      "cover": "media/fl-12-24-c6-group-chat-cover.jpg",
+      "posted_at": "2026-12-24T08:11+08:00",
+      "media_id": "18662840146015171"
     },
     {
       "date": "2026-12-25",
