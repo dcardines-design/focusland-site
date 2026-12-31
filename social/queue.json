@@ -579,6 +579,83 @@
       "caption": "number 3 will not be happening\n\n#2027goals #newyearresolutions #notesapp",
       "posted": false,
       "cover": "media/fl-12-26-c7-goals-cover.jpg"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "am",
+      "kind": "reel",
+      "files": [
+        "media/fl-01-02-t7-resolutions.mp4"
+      ],
+      "caption": "january is a long month\n\n#newyear #resolutions #studentlife",
+      "posted": false,
+      "cover": "media/fl-01-02-t7-resolutions-cover.jpg"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "pm",
+      "kind": "reel",
+      "files": [
+        "media/fl-01-02-t3-library.mp4"
+      ],
+      "caption": "the library has a life. we don't\n\n#studentlife #finals #studywithme",
+      "posted": false,
+      "cover": "media/fl-01-02-t3-library-cover.jpg"
+    },
+    {
+      "date": "2027-01-03",
+      "slot": "am",
+      "kind": "reel",
+      "files": [
+        "media/fl-01-03-t1-mom.mp4"
+      ],
+      "caption": "she asked a simple question 💀\n\n#studentlife #studytok #procrastination",
+      "posted": false,
+      "cover": "media/fl-01-03-t1-mom-cover.jpg"
+    },
+    {
+      "date": "2027-01-04",
+      "slot": "am",
+      "kind": "reel",
+      "files": [
+        "media/fl-01-04-t2-you-up.mp4"
+      ],
+      "caption": "9pm to 1am, still loading\n\n#studentlife #lockin #bodydoubling",
+      "posted": false,
+      "cover": "media/fl-01-04-t2-you-up-cover.jpg"
+    },
+    {
+      "date": "2027-01-05",
+      "slot": "am",
+      "kind": "reel",
+      "files": [
+        "media/fl-01-05-t4-wfh.mp4"
+      ],
+      "caption": "two loads. zero tasks\n\n#wfh #remotework #productivity",
+      "posted": false,
+      "cover": "media/fl-01-05-t4-wfh-cover.jpg"
+    },
+    {
+      "date": "2027-01-06",
+      "slot": "am",
+      "kind": "reel",
+      "files": [
+        "media/fl-01-06-t5-text-me.mp4"
+      ],
+      "caption": "accountability buddy, accountable to no one\n\n#bodydoubling #studybuddy #accountability",
+      "posted": false,
+      "cover": "media/fl-01-06-t5-text-me-cover.jpg"
+    },
+    {
+      "date": "2027-01-07",
+      "slot": "am",
+      "kind": "reel",
+      "files": [
+        "media/fl-01-07-t6-roommate.mp4"
+      ],
+      "caption": "quiet tiktok is still tiktok\n\n#studentlife #roommates #focus",
+      "posted": false,
+      "cover": "media/fl-01-07-t6-roommate-cover.jpg"
     }
   ]
 }
