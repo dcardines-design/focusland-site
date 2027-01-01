@@ -7,6 +7,9 @@
   (function () {
     var m = location.pathname.match(/^\/r\/([A-Za-z0-9]+)\/?$/);
     if (m) location.replace('/r/?c=' + m[1]);
+    // Friend invites (focusland.co/i/DANTE-4821) go to the invite page too.
+    var n = location.pathname.match(/^\/i\/([A-Za-z0-9-]+)\/?$/);
+    if (n) location.replace('/i/?c=' + n[1]);
   })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
